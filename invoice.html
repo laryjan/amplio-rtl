@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/invoice.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Invoice | Amplio</title>
+  <meta name="description" content="A printable invoice for marketing services.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/invoice.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Invoice | Amplio">
+  <meta property="og:description" content="A printable invoice for marketing services.">
+  <meta property="og:url" content="https://amplio.example/invoice.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/invoice.html",
+          "name": "Invoice | Amplio",
+          "description": "A printable invoice for marketing services.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ MINIMAL HEADER ============ -->
+<header class="site-header bare-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      <a class="btn btn-line btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to website</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="bare-main">
+<!-- ============ INVOICE (printable, A4) ============ -->
+<section class="rp-doc rp-print" data-rp-invoice>
+
+  <!-- toolbar (screen only) -->
+  <div class="rp-bar rp-noprint">
+    <div class="container rp-bar-in">
+      <div class="rp-bar-title">
+        <a class="btn btn-line btn-sm" href="client-dashboard.html#invoices"><i class="bi bi-arrow-left" aria-hidden="true"></i> Invoices</a>
+        <span><b>INV-2026-114</b><small>Bloomly Inc. · $14,800.50 · due 15 October 2026</small></span>
+      </div>
+      <div class="d-flex flex-wrap gap-2">
+        <button class="btn btn-line btn-sm" type="button" data-rp-print><i class="bi bi-printer" aria-hidden="true"></i> Print</button>
+        <button class="btn btn-line btn-sm" type="button" data-rp-print data-rp-file="Amplio-INV-2026-114"><i class="bi bi-download" aria-hidden="true"></i> Download PDF</button>
+        <a class="btn btn-brand btn-sm" href="#pay">Pay now <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container rp-doc-in">
+    <article class="rp-sheet rp-invoice" aria-labelledby="invTitle">
+
+      <header class="rp-inv-head">
+        <div>
+          <span class="rp-logo"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</span>
+          <address class="rp-addr mt-3">
+            <b>Amplio Growth Inc.</b><br>
+            548 Market Street, Suite 300<br>
+            San Francisco, CA 94104, USA<br>
+            EIN 88-4127305 · billing@amplio.example
+          </address>
+        </div>
+        <div class="rp-inv-title">
+          <h1 id="invTitle">Invoice</h1>
+          <span class="rp-status is-open"><i class="bi bi-clock" aria-hidden="true"></i> Open · due in 6 days</span>
+        </div>
+      </header>
+
+      <div class="rp-inv-meta">
+        <div class="rp-billto">
+          <span class="rp-label">Bill to</span>
+          <address class="rp-addr mb-0">
+            <b>Bloomly Inc.</b><br>
+            Attn. Nina Kowalski, Head of Marketing<br>
+            2200 Larkin Street, Floor 4<br>
+            San Francisco, CA 94109, USA<br>
+            accounts@bloomly.example
+          </address>
+        </div>
+        <dl class="rp-inv-dl">
+          <div><dt>Invoice number</dt><dd>INV-2026-114</dd></div>
+          <div><dt>Issue date</dt><dd>1 October 2026</dd></div>
+          <div><dt>Due date</dt><dd>15 October 2026</dd></div>
+          <div><dt>PO number</dt><dd>BLM-PO-7731</dd></div>
+          <div><dt>Service period</dt><dd>1 to 31 October 2026</dd></div>
+        </dl>
+      </div>
+
+      <div class="rp-items-wrap" tabindex="0" role="region" aria-label="Invoice items">
+        <table class="rp-items">
+          <caption class="visually-hidden">Invoice line items</caption>
+          <thead>
+            <tr>
+              <th scope="col">Description</th>
+              <th scope="col" class="num">Qty</th>
+              <th scope="col" class="num">Rate</th>
+              <th scope="col" class="num">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><b>Growth plan retainer, October 2026</b><small>Strategy, paid search, paid social, SEO and weekly reporting</small></th>
+              <td class="num">1</td><td class="num">$9,800.00</td><td class="num">$9,800.00</td>
+            </tr>
+            <tr>
+              <th scope="row"><b>Ad creative production</b><small>Gift guide set: 12 static and video variants for Meta and Pinterest</small></th>
+              <td class="num">12</td><td class="num">$200.00</td><td class="num">$2,400.00</td>
+            </tr>
+            <tr>
+              <th scope="row"><b>AI search visibility tracking</b><small>1,200 buyer questions tracked weekly across AI assistants</small></th>
+              <td class="num">1</td><td class="num">$1,200.00</td><td class="num">$1,200.00</td>
+            </tr>
+            <tr>
+              <th scope="row"><b>Landing page A/B test</b><small>Lunaria collab page: two headline and layout variants</small></th>
+              <td class="num">1</td><td class="num">$1,600.00</td><td class="num">$1,600.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rp-inv-bottom">
+        <div class="rp-inv-notes">
+          <span class="rp-label">Notes</span>
+          <p>Thank you for a strong September, Nina. Media spend for October is billed by the ad platforms directly and is not part of this invoice.</p>
+          <span class="rp-label">Terms</span>
+          <p class="mb-0">Payment due within 14 days. Late payments carry 1.5% interest a month. Questions about this invoice: billing@amplio.example.</p>
+        </div>
+        <dl class="rp-sums">
+          <div><dt>Subtotal</dt><dd>$15,000.00</dd></div>
+          <div><dt>Partner credit (8%)</dt><dd>-$1,200.00</dd></div>
+          <div><dt>Taxable amount</dt><dd>$13,800.00</dd></div>
+          <div><dt>Sales tax (7.25%)</dt><dd>$1,000.50</dd></div>
+          <div class="rp-sum-total"><dt>Total due</dt><dd>$14,800.50</dd></div>
+        </dl>
+      </div>
+
+      <div class="rp-pay" id="pay">
+        <div class="rp-pay-bank">
+          <span class="rp-label">Pay by bank transfer (ACH or wire)</span>
+          <dl class="rp-pay-dl">
+            <div><dt>Bank</dt><dd>First Harbor Bank, San Francisco</dd></div>
+            <div><dt>Account name</dt><dd>Amplio Growth Inc.</dd></div>
+            <div>
+              <dt>Account number</dt>
+              <dd><span id="invAcc">4820 1937 6604</span> <button class="rp-copy rp-noprint" type="button" data-rp-copy="#invAcc" aria-label="Copy account number"><i class="bi bi-copy" aria-hidden="true"></i></button></dd>
+            </div>
+            <div><dt>Routing (ABA)</dt><dd>121 000 248</dd></div>
+            <div><dt>SWIFT</dt><dd>FHBKUS6S</dd></div>
+            <div>
+              <dt>Reference</dt>
+              <dd><span id="invRef">INV-2026-114</span> <button class="rp-copy rp-noprint" type="button" data-rp-copy="#invRef" aria-label="Copy payment reference"><i class="bi bi-copy" aria-hidden="true"></i></button></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="rp-pay-card">
+          <span class="rp-label">Or pay by card</span>
+          <p>Visa, Mastercard and Amex, processed securely. A 2.9% card fee applies.</p>
+          <a class="btn btn-ink rp-noprint" href="checkout.html"><i class="bi bi-credit-card" aria-hidden="true"></i> Pay $14,800.50 by card</a>
+          <p class="rp-print-only small mb-0">Pay online: amplio.example/pay/INV-2026-114</p>
+          <p class="rp-copy-msg small mb-0" role="status"></p>
+        </div>
+      </div>
+
+      <footer class="rp-inv-foot">
+        <span>Amplio Growth Inc. · amplio.example</span>
+        <span>INV-2026-114 · page 1 of 1</span>
+      </footer>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="bare-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></span>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/invoice.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+</html>

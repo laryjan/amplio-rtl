@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/onepage.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:07 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Amplio | One-Page Agency Site</title>
+  <meta name="description" content="One-page version with the full photo cover hero and a menu that scrolls to each section.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/onepage.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Amplio | One-Page Agency Site">
+  <meta property="og:description" content="One-page version with the full photo cover hero and a menu that scrolls to each section.">
+  <meta property="og:url" content="https://amplio.example/onepage.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/onepage.html",
+          "name": "Amplio | One-Page Agency Site",
+          "description": "One-page version with the full photo cover hero and a menu that scrolls to each section.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+
+    <nav class="main-nav nav d-flex" aria-label="Main" data-spy>
+      <div class="dropdown">
+        <a class="nav-link dropdown-toggle" href="#top" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Demos</a>
+        <div class="dropdown-menu dropdown-homes has-two">
+          <div>
+            <h6>Home pages</h6>
+            <ul>
+              <li><a class="dropdown-item" href="index.html"><span class="home-no">1</span><span><strong>Home 1</strong><small>Full photo cover</small></span></a></li>
+              <li><a class="dropdown-item" href="index-2.html"><span class="home-no">2</span><span><strong>Home 2</strong><small>Arch photo</small></span></a></li>
+              <li><a class="dropdown-item" href="index-3.html"><span class="home-no">3</span><span><strong>Home 3</strong><small>Big type</small></span></a></li>
+              <li><a class="dropdown-item" href="index-4.html"><span class="home-no">4</span><span><strong>Home 4</strong><small>Bento grid</small></span></a></li>
+              <li><a class="dropdown-item" href="index-5.html"><span class="home-no">5</span><span><strong>Home 5</strong><small>Video showreel</small></span></a></li>
+              <li><a class="dropdown-item" href="index-6.html"><span class="home-no">6</span><span><strong>Home 6</strong><small>Dark neon</small></span></a></li>
+              <li><a class="dropdown-item" href="index-7.html"><span class="home-no">7</span><span><strong>Home 7</strong><small>SEO agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-8.html"><span class="home-no">8</span><span><strong>Home 8</strong><small>Freelancer</small></span></a></li>
+              <li><a class="dropdown-item" href="index-9.html"><span class="home-no">9</span><span><strong>Home 9</strong><small>Hero slider</small></span></a></li>
+              <li><a class="dropdown-item" href="index-10.html"><span class="home-no">10</span><span><strong>Home 10</strong><small>Social &amp; creators</small></span></a></li>
+              <li><a class="dropdown-item" href="index-11.html"><span class="home-no">11</span><span><strong>Home 11</strong><small>SaaS growth</small></span></a></li>
+              <li><a class="dropdown-item" href="index-12.html"><span class="home-no">12</span><span><strong>Home 12</strong><small>PPC agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-13.html"><span class="home-no">13</span><span><strong>Home 13</strong><small>Local business</small></span></a></li>
+              <li><a class="dropdown-item" href="index-14.html"><span class="home-no">14</span><span><strong>Home 14</strong><small>AI marketing</small></span></a></li>
+              <li><a class="dropdown-item" href="index-15.html"><span class="home-no">15</span><span><strong>Home 15</strong><small>Branding studio</small></span></a></li>
+              <li><a class="dropdown-item" href="index-16.html"><span class="home-no">16</span><span><strong>Home 16</strong><small>Web agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-17.html"><span class="home-no">17</span><span><strong>Home 17</strong><small>E-commerce growth</small></span></a></li>
+              <li><a class="dropdown-item" href="index-18.html"><span class="home-no">18</span><span><strong>Home 18</strong><small>B2B lead gen</small></span></a></li>
+              <li><a class="dropdown-item" href="index-19.html"><span class="home-no">19</span><span><strong>Home 19</strong><small>Video studio</small></span></a></li>
+              <li><a class="dropdown-item" href="index-20.html"><span class="home-no">20</span><span><strong>Home 20</strong><small>PR agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-21.html"><span class="home-no">21</span><span><strong>Home 21</strong><small>Real estate</small></span></a></li>
+              <li><a class="dropdown-item" href="index-22.html"><span class="home-no">22</span><span><strong>Home 22</strong><small>Healthcare</small></span></a></li>
+              <li><a class="dropdown-item" href="index-23.html"><span class="home-no">23</span><span><strong>Home 23</strong><small>Education</small></span></a></li>
+              <li><a class="dropdown-item" href="index-24.html"><span class="home-no">24</span><span><strong>Home 24</strong><small>Events</small></span></a></li>
+            </ul>
+          </div>
+          <div>
+            <h6>One-page</h6>
+            <ul>
+              <li><a class="dropdown-item active" href="onepage.html"><span class="home-no">1</span><span><strong>One-page 1</strong><small>Photo cover</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-2.html"><span class="home-no">2</span><span><strong>One-page 2</strong><small>Arch photo</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-3.html"><span class="home-no">3</span><span><strong>One-page 3</strong><small>Big type</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-4.html"><span class="home-no">4</span><span><strong>One-page 4</strong><small>Bento grid</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-5.html"><span class="home-no">5</span><span><strong>One-page 5</strong><small>Video hero</small></span></a></li>
+            </ul>
+            <h6 class="mt-3">Direction</h6>
+            <ul>
+              <li><a class="dropdown-item" href="https://netmakers.pl/amplio-wm/onepage.html" data-dir-switch><span class="home-no"><i class="bi bi-translate" aria-hidden="true"></i></span><span><strong>LTR version</strong><small>Left-to-right layout</small></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <a class="nav-link" href="#services">Services</a><a class="nav-link" href="#work">Work</a><a class="nav-link" href="#process">Process</a><a class="nav-link" href="#pricing">Pricing</a><a class="nav-link" href="#reviews">Reviews</a><a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-icon theme-toggle" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search"><i class="bi bi-search" aria-hidden="true"></i></button>
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      
+      <a class="btn btn-ink d-none d-sm-inline-flex" href="#contact">Book a call <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu"><i class="bi bi-list fs-4" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+
+<!-- Mobile menu -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" role="dialog" aria-labelledby="mobileNavLabel">
+  <div class="offcanvas-header">
+    <span class="brand" id="mobileNavLabel"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <nav class="nav flex-column mobile-nav" aria-label="Mobile">
+      <a class="nav-link" href="#top">Home</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#work">Work</a><a class="nav-link" href="#process">Process</a><a class="nav-link" href="#pricing">Pricing</a><a class="nav-link" href="#reviews">Reviews</a><a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-brand mt-4 justify-content-center" href="#contact">Book a free strategy call</a>
+    <p class="mt-auto mb-0 pt-4 text-muted-2 small">hello@amplio.example · +1 (415) 000 0000</p>
+  </div>
+</div>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero-cover">
+  <div class="hc-frame">
+    <div class="hc-bg ph"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=2000&amp;q=80" srcset="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=1024&amp;q=80 1024w, https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w" sizes="100vw" alt="" width="2000" height="1300" fetchpriority="high"></div>
+    <a class="hc-play" href="../../../videos.pexels.com/video-files/5028622/5028622-uhd_2560_1440_25fps.mp4" data-video="../../../videos.pexels.com/video-files/5028622/5028622-uhd_2560_1440_25fps.mp4" aria-label="Watch our showreel">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ2" d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1-96 0"/></defs><text><textPath href="#circ2">Showreel 2026 · Showreel 2026 · </textPath></text></svg>
+      <span class="core"><i class="bi bi-play-fill" aria-hidden="true"></i></span>
+    </a>
+    <div class="hc-inner">
+      <div class="row g-4 align-items-end">
+        <div class="col-lg-7">
+          <span class="pill reveal"><span class="dot"></span>Growth marketing agency · since 2014</span>
+          <h1 class="reveal" style="--d:.08s">Marketing that makes you <span class="text-brand">impossible</span> <em class="serif">to ignore.</em></h1>
+          <p class="lead reveal" style="--d:.16s">SEO, paid media, social and content run by one senior team, measured against the number that matters: profit.</p>
+          <div class="d-flex flex-wrap gap-2 mt-4 reveal" style="--d:.24s">
+            <a class="btn btn-brand" href="#contact">Get a free growth audit <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            <a class="btn btn-line" href="#work">See our work</a>
+          </div>
+        </div>
+        <div class="col-lg-5 reveal" style="--d:.3s">
+          <div class="hc-review mb-3 ms-lg-auto"><div class="avatar-stack">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42">
+            <img class="avatar" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42">
+          </div><span class="small"><span class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span><br><strong>4.9/5</strong> from 180+ reviews</span></div>
+          <div class="hc-stats">
+            <div><div class="n">340<sup>+</sup></div><small>campaigns</small></div>
+            <div><div class="n">6.4<sup>x</sup></div><small>average ROAS</small></div>
+            <div><div class="n">$48<sup>M</sup></div><small>client revenue</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ============ CLIENT LOGOS ============ -->
+<section class="logos" aria-label="Clients">
+  <div class="container-fluid px-0">
+    <div class="marquee-wrap">
+      <div class="marquee" aria-hidden="true">
+        <span class="client"><i class="bi bi-hexagon-fill"></i>Hexaloop</span>
+        <span class="client"><i class="bi bi-circle-half"></i>Lunaria</span>
+        <span class="client"><i class="bi bi-triangle-fill"></i>Peakform</span>
+        <span class="client"><i class="bi bi-flower1"></i>Bloomly</span>
+        <span class="client"><i class="bi bi-lightning-charge-fill"></i>Voltra</span>
+        <span class="client"><i class="bi bi-suit-diamond-fill"></i>Gemstack</span>
+        <span class="client"><i class="bi bi-cloud-fill"></i>Nimbus&amp;Co</span>
+        <span class="client"><i class="bi bi-hexagon-fill"></i>Hexaloop</span>
+        <span class="client"><i class="bi bi-circle-half"></i>Lunaria</span>
+        <span class="client"><i class="bi bi-triangle-fill"></i>Peakform</span>
+        <span class="client"><i class="bi bi-flower1"></i>Bloomly</span>
+        <span class="client"><i class="bi bi-lightning-charge-fill"></i>Voltra</span>
+        <span class="client"><i class="bi bi-suit-diamond-fill"></i>Gemstack</span>
+        <span class="client"><i class="bi bi-cloud-fill"></i>Nimbus&amp;Co</span>
+      </div>
+    </div>
+    <p class="visually-hidden">Trusted by Hexaloop, Lunaria, Peakform, Bloomly, Voltra, Gemstack and Nimbus&amp;Co.</p>
+  </div>
+</section>
+
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="row align-items-end g-4 section-head mw-100">
+      <div class="col-lg-7">
+        <span class="eyebrow">What we do</span>
+        <h2>Every channel your customers use, <em class="serif">one team</em> behind it.</h2>
+      </div>
+      <div class="col-lg-5">
+        <p class="lead mb-0">Pick a single service or let us run the whole funnel. Either way you get a senior strategist, weekly reporting and no long contracts.</p>
+      </div>
+    </div>
+    <div class="srv-list">
+      <a class="srv-row reveal" href="service-details.html">
+        <span class="srv-num">01</span>
+        <span class="srv-title">SEO &amp; content</span>
+        <span class="srv-desc">Technical audits, topic clusters and link earning that compound month after month.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">Technical SEO</span><span class="tag">Content</span><span class="tag">Local</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+      <a class="srv-row reveal" href="service-details-2.html">
+        <span class="srv-num">02</span>
+        <span class="srv-title">Paid media</span>
+        <span class="srv-desc">Google, Meta, TikTok and LinkedIn campaigns built around margin, not vanity metrics.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">PPC</span><span class="tag">Paid social</span><span class="tag">Shopping</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+      <a class="srv-row reveal" href="services.html">
+        <span class="srv-num">03</span>
+        <span class="srv-title">Social media</span>
+        <span class="srv-desc">Always-on content, community management and creators who actually fit your brand.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">Organic</span><span class="tag">Influencers</span><span class="tag">UGC</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+      <a class="srv-row reveal" href="services.html">
+        <span class="srv-num">04</span>
+        <span class="srv-title">Brand &amp; creative</span>
+        <span class="srv-desc">Positioning, visual identity and ad creative tested weekly so the winners scale fast.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">Identity</span><span class="tag">Ad creative</span><span class="tag">Video</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+      <a class="srv-row reveal" href="services.html">
+        <span class="srv-num">05</span>
+        <span class="srv-title">Email &amp; CRM</span>
+        <span class="srv-desc">Lifecycle flows and newsletters that turn first-time buyers into regulars.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">Automation</span><span class="tag">Klaviyo</span><span class="tag">HubSpot</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+      <a class="srv-row reveal" href="services.html">
+        <span class="srv-num">06</span>
+        <span class="srv-title">Analytics &amp; CRO</span>
+        <span class="srv-desc">Clean tracking, honest attribution and A/B tests that lift conversion on the traffic you already have.<span class="d-flex flex-wrap gap-1 mt-3"><span class="tag">GA4</span><span class="tag">A/B tests</span><span class="tag">Dashboards</span></span></span>
+        <span class="srv-img ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="420" loading="lazy"></span>
+        <span class="srv-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ ABOUT + STATS ============ -->
+<section class="section bg-ink about" id="about">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="container position-relative">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-6 order-lg-2">
+        <span class="eyebrow">Why Amplio</span>
+        <p class="statement mb-4 reveal">
+          We are 42 strategists, creatives and analysts who treat your budget <span class="text-brand">like our own</span>. <span class="faded">No juniors hiding behind decks, no 12-month lock-ins, just clear numbers every week.</span>
+        </p>
+        <a class="btn btn-brand" href="team.html">Meet the team <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="col-lg-6">
+        <div class="collage reveal">
+          <figure class="c1 ph m-0"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="The Amplio studio during a busy afternoon" width="800" height="1000" loading="lazy"></figure>
+          <figure class="c2 ph m-0"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Two strategists reviewing campaign results" width="700" height="520" loading="lazy"></figure>
+          <figure class="c3 ph m-0"><img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Meeting area in the Amplio studio" width="600" height="600" loading="lazy"></figure>
+          <div class="c-badge"><span class="n">12</span><span>years of<br>growth work</span></div>
+          <svg class="spark s3" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4 mt-5">
+      <div class="col-6 col-lg-3 reveal">
+        <div class="stat">
+          <div class="n"><span data-count="340">340</span><sup>+</sup></div>
+          <p class="text-muted-2 mb-0 mt-2">campaigns launched</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 reveal" style="--d:.08s">
+        <div class="stat">
+          <div class="n">$<span data-count="48">48</span><sup>M</sup></div>
+          <p class="text-muted-2 mb-0 mt-2">revenue generated for clients</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 reveal" style="--d:.16s">
+        <div class="stat">
+          <div class="n"><span data-count="6.4" data-decimals="1">6.4</span><sup>x</sup></div>
+          <p class="text-muted-2 mb-0 mt-2">average return on ad spend</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3 reveal" style="--d:.24s">
+        <div class="stat">
+          <div class="n"><span data-count="96">96</span><sup>%</sup></div>
+          <p class="text-muted-2 mb-0 mt-2">clients stay after year one</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CASE STUDIES ============ -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-head mw-100">
+      <div style="max-width:680px">
+        <span class="eyebrow">Selected work</span>
+        <h2>Results our clients <em class="serif">brag about</em>.</h2>
+      </div>
+      <a class="btn btn-line" href="work.html">All case studies <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-7 reveal"><a class="case case-lg" href="case-study.html">
+          <div class="case-media ph"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Workshop with the Bloomly founders" width="1200" height="900" loading="lazy">
+            <span class="case-metric"><b>+184%</b> online sales</span>
+            <span class="case-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+          <div class="d-flex gap-2 mb-2"><span class="tag">E-commerce</span><span class="tag">Paid social</span></div>
+          <h3>Bloomly: from local florist to a national D2C brand</h3>
+        </a></div>
+      <div class="col-lg-5">
+        <div class="row g-4 g-lg-5">
+          <div class="col-md-6 col-lg-12 reveal" style="--d:.08s"><a class="case " href="case-study.html">
+          <div class="case-media ph"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Hexaloop marketing team reviewing pipeline data" width="800" height="600" loading="lazy">
+            <span class="case-metric"><b>-47%</b> cost per lead</span>
+            <span class="case-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+          <div class="d-flex gap-2 mb-2"><span class="tag">B2B SaaS</span><span class="tag">SEO + PPC</span></div>
+          <h3>Hexaloop: a pipeline that fills itself before quarter end</h3>
+        </a></div>
+          <div class="col-md-6 col-lg-12 reveal" style="--d:.16s"><a class="case " href="case-study.html">
+          <div class="case-media ph"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Peakform creators presenting a content plan" width="800" height="600" loading="lazy">
+            <span class="case-metric"><b>3.1M</b> organic views</span>
+            <span class="case-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+          <div class="d-flex gap-2 mb-2"><span class="tag">Fitness app</span><span class="tag">TikTok &amp; UGC</span></div>
+          <h3>Peakform: 120k installs from creator-led content</h3>
+        </a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ PROCESS ============ -->
+<section class="section bg-surface-2" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How we work</span>
+      <h2>From first call to <em class="serif">scaling</em> in four steps.</h2>
+    </div>
+    <div class="row g-3 g-lg-4">
+      <div class="col-sm-6 col-lg-3 reveal">
+        <div class="step card-soft">
+          <div class="no">01</div>
+          <h3>Audit</h3>
+          <p class="text-muted-2">We dig into your analytics, ad accounts and competitors and show you where the money leaks.</p><span class="dur"><i class="bi bi-clock"></i> Week 1</span></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal" style="--d:.08s">
+        <div class="step card-soft">
+          <div class="no">02</div>
+          <h3>Strategy</h3>
+          <p class="text-muted-2">A 90-day plan with channels, budgets and targets you can hold us to.</p><span class="dur"><i class="bi bi-clock"></i> Week 2</span></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal" style="--d:.16s">
+        <div class="step card-soft">
+          <div class="no">03</div>
+          <h3>Launch</h3>
+          <p class="text-muted-2">Creative, tracking and campaigns go live, with tests planned from day one.</p><span class="dur"><i class="bi bi-clock"></i> Weeks 3–4</span></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 reveal" style="--d:.24s">
+        <div class="step card-soft">
+          <div class="no">04</div>
+          <h3>Scale</h3>
+          <p class="text-muted-2">We double down on what works, cut what doesn't and report every Monday.</p><span class="dur"><i class="bi bi-clock"></i> Ongoing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="row g-4 align-items-end mb-5">
+      <div class="col-lg-7">
+        <span class="eyebrow">Client love</span>
+        <h2>Don't take our word, <em class="serif">take theirs</em>.</h2>
+      </div>
+      <div class="col-lg-5 d-flex align-items-center justify-content-lg-end gap-4">
+        <div>
+          <div class="rating-big">4.9</div>
+          <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+          <small class="text-muted-2">Clutch &amp; Google reviews</small>
+        </div>
+        <div class="d-flex gap-2">
+          <button class="btn btn-line btn-icon" type="button" data-scroll="-1" aria-controls="quotes" aria-label="Previous reviews"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+          <button class="btn btn-ink btn-icon" type="button" data-scroll="1" aria-controls="quotes" aria-label="Next reviews"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" role="region" aria-label="Client reviews, scrollable">
+      <figure class="quote card-soft m-0">
+        <span class="result"><i class="bi bi-graph-up-arrow"></i>+184% online sales</span>
+        <blockquote>“They rebuilt our ads from scratch and within a quarter we had to hire two people just to pack orders. Best decision we made last year.”</blockquote>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>Maya Reyes</strong><br><small class="text-muted-2">Founder, Bloomly</small></div>
+        </footer>
+      </figure>
+      <figure class="quote card-soft is-brand m-0">
+        <span class="result"><i class="bi bi-graph-down-arrow"></i>-47% cost per lead</span>
+        <blockquote>“Finally an agency that talks about pipeline and not impressions. The Monday report is the first email I open.”</blockquote>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>Daniel Tan</strong><br><small class="text-muted-2">VP Marketing, Hexaloop</small></div>
+        </footer>
+      </figure>
+      <figure class="quote card-soft m-0">
+        <span class="result"><i class="bi bi-phone"></i>120k app installs</span>
+        <blockquote>“Their creator network is the real deal. Content felt native, and our cost per install dropped every single month.”</blockquote>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>Sofia Kowalska</strong><br><small class="text-muted-2">Growth Lead, Peakform</small></div>
+        </footer>
+      </figure>
+      <figure class="quote card-soft m-0">
+        <span class="result"><i class="bi bi-search"></i>Top 3 for 140 keywords</span>
+        <blockquote>“SEO always felt like a black box. Amplio showed us exactly what they did and why, and the traffic speaks for itself.”</blockquote>
+        <footer><img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>James Okafor</strong><br><small class="text-muted-2">CEO, Nimbus&amp;Co</small></div>
+        </footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ PRICING ============ -->
+<section class="section bg-surface-2" id="pricing">
+  <div class="container">
+    <div class="text-center mx-auto section-head">
+      <span class="eyebrow">Pricing</span>
+      <h2>Simple plans, <em class="serif">no lock-ins</em>.</h2>
+      <p class="lead mt-3">Ad spend is paid directly to the platforms. Cancel any month with 30 days notice.</p>
+      <div class="billing-switch mt-3" role="group" aria-label="Billing period">
+        <button type="button" aria-pressed="true" data-billing="monthly">Monthly</button>
+        <button type="button" aria-pressed="false" data-billing="yearly">Yearly <span class="save">-15%</span></button>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="plan card-soft">
+          <h3>Starter</h3>
+          <p class="text-muted-2">For young brands testing one channel.</p>
+          <div class="price mt-2">$<span data-monthly="1,490" data-yearly="1,265">1,490</span> <small>/ month</small></div>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i>1 channel (SEO or paid)</li>
+            <li><i class="bi bi-check-circle-fill"></i>Up to $10k monthly ad spend</li>
+            <li><i class="bi bi-check-circle-fill"></i>Monthly report and call</li>
+            <li><i class="bi bi-check-circle-fill"></i>Tracking setup</li>
+          </ul>
+          <a class="btn btn-line" href="contact.html">Start with Starter</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal" style="--d:.08s">
+        <div class="plan card-soft featured">
+          <div class="d-flex justify-content-between align-items-center"><h3 class="mb-0">Growth</h3><span class="badge-pop">Most popular</span></div>
+          <p class="text-muted-2 mt-2">For teams ready to scale across channels.</p>
+          <div class="price mt-2">$<span data-monthly="3,900" data-yearly="3,315">3,900</span> <small>/ month</small></div>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i>3 channels of your choice</li>
+            <li><i class="bi bi-check-circle-fill"></i>Up to $50k monthly ad spend</li>
+            <li><i class="bi bi-check-circle-fill"></i>8 ad creatives every month</li>
+            <li><i class="bi bi-check-circle-fill"></i>Weekly report and Slack channel</li>
+            <li><i class="bi bi-check-circle-fill"></i>A/B testing program</li>
+          </ul>
+          <a class="btn btn-brand" href="contact.html">Choose Growth <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal" style="--d:.16s">
+        <div class="plan card-soft">
+          <h3>Scale</h3>
+          <p class="text-muted-2">Full-funnel team for established brands.</p>
+          <div class="price mt-2">$<span data-monthly="7,500" data-yearly="6,375">7,500</span> <small>/ month</small></div>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i>All channels, one strategy</li>
+            <li><i class="bi bi-check-circle-fill"></i>Unlimited ad spend</li>
+            <li><i class="bi bi-check-circle-fill"></i>Dedicated creative studio</li>
+            <li><i class="bi bi-check-circle-fill"></i>Live dashboard and quarterly workshop</li>
+          </ul>
+          <a class="btn btn-line" href="contact.html">Talk to sales</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="mb-4">Questions, <em class="serif">answered</em>.</h2>
+        <div class="faq-aside card-soft">
+          <img class="avatar avatar-lg mb-3" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="Emma Varga" width="64" height="64" loading="lazy">
+          <h3 class="h5">Still unsure?</h3>
+          <p class="text-muted-2">Book 20 minutes with Emma, our head of strategy. No pitch, just honest advice.</p>
+          <a class="btn btn-ink" href="contact.html">Book a call <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="accordion" id="faqList">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">How soon will we see results?</button></h3>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqList">
+              <div class="accordion-body">Paid campaigns usually show clear signals within 2–4 weeks. SEO builds slower: most clients see meaningful organic growth after 3–6 months, and it keeps compounding.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">Do we have to sign a long contract?</button></h3>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqList">
+              <div class="accordion-body">No. All plans are month to month with 30 days notice. We would rather keep you with results than with paperwork.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">Who owns the ad accounts and data?</button></h3>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqList">
+              <div class="accordion-body">You do, always. We work inside your accounts, so every campaign, audience and report stays with you if we part ways.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">What industries do you work with?</button></h3>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqList">
+              <div class="accordion-body">Mostly e-commerce, SaaS, health and beauty, and local service businesses. If you sell online and want to grow, we are probably a fit.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5" aria-expanded="false" aria-controls="q5">How do you report on performance?</button></h3>
+            <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqList">
+              <div class="accordion-body">A live dashboard, a short written report every Monday and a monthly strategy call. Growth and Scale plans also get a shared Slack channel.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CTA ============ -->
+<section class="pb-5" id="contact">
+  <div class="container">
+    <div class="cta reveal">
+      <div class="cta-photo ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" width="1000" height="900" loading="lazy"></div>
+      <svg class="spark s4" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+      <div class="row g-4 align-items-end position-relative">
+        <div class="col-lg-7">
+          <h2 class="mb-4">Ready to grow <em class="serif">louder</em>?</h2>
+          <p class="fs-5 mb-4" style="max-width:34rem">Get a free 30-minute growth audit. We will show you three things you can fix this month, even if you never hire us.</p>
+          <form class="cta-form" action="#" method="post" novalidate>
+            <label class="visually-hidden" for="ctaEmail">Work email</label>
+            <input type="email" id="ctaEmail" name="email" placeholder="Your work email" autocomplete="email" required>
+            <button class="btn btn-ink" type="submit">Get my audit</button>
+          </form>
+          <p class="small mt-2 mb-0" id="ctaMsg" role="status"></p>
+          <p class="mt-4 mb-0"><span class="fw-semibold">Prefer to talk?</span> <a class="fw-semibold" href="tel:+14150000000">+1 (415) 000 0000</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+
+  <div class="container mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="h4 m-0">Follow us @amplio.studio</h2><a class="small fw-semibold" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+    <div class="insta">
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 1"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 2"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 3"><img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 4"><img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 5"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 6"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <a class="brand mb-3" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+        <p class="text-muted-2 footer-about">A growth marketing agency for brands that want measurable revenue, not just reach.</p>
+        <div class="socials d-flex gap-2">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h2 class="f-head">Services</h2>
+        <ul>
+          <li><a href="service-details.html">SEO &amp; content</a></li>
+          <li><a href="service-details-2.html">Paid media</a></li>
+          <li><a href="services.html">Social media</a></li>
+          <li><a href="services.html">Brand &amp; creative</a></li>
+          <li><a href="services.html">Email &amp; CRM</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h2 class="f-head">Company</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Case studies</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <h2 class="f-head">Growth notes</h2>
+        <p class="text-muted-2 small">One email every two weeks: what worked in our clients' campaigns. No spam.</p>
+        <form class="footer-news" action="https://netmakers.pl/amplio-wm/assets/php/newsletter.php" method="post" novalidate>
+          <input type="hidden" name="source" value="footer">
+          <label class="visually-hidden" for="newsEmail">Email address</label>
+          <input type="email" id="newsEmail" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn-brand btn-icon" type="submit" aria-label="Subscribe"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+        </form>
+        <p class="small mt-2 mb-3 form-msg" role="status"></p>
+        <p class="mb-1 small">548 Market Street, Suite 300, San Francisco, CA 94104</p>
+        <p class="mb-0 small"><a href="mailto:hello@amplio.example">hello@amplio.example</a> · <a href="tel:+14150000000">+1 (415) 000 0000</a></p>
+      </div>
+    </div>
+    <div class="footer-word" aria-hidden="true">amplio</div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="#" data-cookie-open>Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+<!-- Mobile bottom bar (phones and tablets; main.js hides it while you scroll down) -->
+<nav class="mobile-dock" aria-label="Quick links">
+  <a href="index.html" aria-current="page"><i class="bi bi-house" aria-hidden="true"></i><span>Home</span></a>
+  <a href="services.html"><i class="bi bi-grid" aria-hidden="true"></i><span>Services</span></a>
+  <a href="work.html"><i class="bi bi-briefcase" aria-hidden="true"></i><span>Work</span></a>
+  <button type="button" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span></button>
+  <a href="contact.html" class="is-cta"><i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span></a>
+</nav>
+
+<!-- Floating chat button: change the number (international format, digits only) or delete this line -->
+<a class="chat-float" href="https://wa.me/14150000000?text=Hi%20Amplio%2C%20I%27d%20like%20to%20talk%20about%20my%20marketing" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i><span>Chat with us</span></a>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/onepage.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:08 GMT -->
+</html>

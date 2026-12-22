@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/register.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:14 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Create an Account | Amplio</title>
+  <meta name="description" content="Create an Amplio client account.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/register.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Create an Account | Amplio">
+  <meta property="og:description" content="Create an Amplio client account.">
+  <meta property="og:url" content="https://amplio.example/register.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/register.html",
+          "name": "Create an Account | Amplio",
+          "description": "Create an Amplio client account.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ MINIMAL HEADER ============ -->
+<header class="site-header bare-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      <a class="btn btn-line btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to website</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="bare-main">
+<!-- ============ CREATE ACCOUNT ============ -->
+<section class="section acc-wrap py-0">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container">
+    <div class="acc-grid">
+
+      <!-- form side -->
+      <div>
+        <div class="card-soft acc-card">
+          <span class="pill mb-3"><span class="dot"></span>Free client account</span>
+          <h1>Start your <em class="serif">portal</em>.</h1>
+          <p class="acc-sub">Two minutes to set up. No card, no contract, cancel whenever.</p>
+
+          <form class="acc-form form-soft" novalidate data-success="Demo only. Your workspace is ready, opening the dashboard…" data-redirect="client-dashboard.html">
+            <div class="mb-3">
+              <label class="form-label" for="regName">Full name</label>
+              <input class="form-control" id="regName" name="name" autocomplete="name" placeholder="Nina Alvarez" data-label="Full name" required>
+              <span class="acc-err" data-err-for="regName" role="alert"></span>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="regEmail">Work email</label>
+              <input class="form-control" type="email" id="regEmail" name="email" autocomplete="email" placeholder="you@company.com" data-label="Work email" required>
+              <span class="acc-err" data-err-for="regEmail" role="alert"></span>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="regCompany">Company</label>
+              <input class="form-control" id="regCompany" name="company" autocomplete="organization" placeholder="Bloomly" data-label="Company" required>
+              <span class="acc-err" data-err-for="regCompany" role="alert"></span>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="regPass">Password</label>
+              <div class="acc-pw">
+                <input class="form-control" type="password" id="regPass" name="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" data-label="Password" required>
+                <button class="acc-pw-btn" type="button" data-pw-toggle="regPass" aria-pressed="false" aria-label="Show password"><i class="bi bi-eye" aria-hidden="true"></i><i class="bi bi-eye-slash" aria-hidden="true"></i></button>
+              </div>
+              <div class="acc-meter" data-pw-meter="regPass" data-level="0">
+                <div class="acc-meter-track" aria-hidden="true"><span></span></div>
+                <small role="status">Use 8+ characters with a number and a symbol.</small>
+              </div>
+              <span class="acc-err" data-err-for="regPass" role="alert"></span>
+            </div>
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="regTerms" name="terms" value="yes" data-label="Terms" required>
+              <label class="form-check-label small" for="regTerms">I agree to the <a href="terms.html">terms of service</a> and the <a href="privacy.html">privacy policy</a>.</label>
+              <span class="acc-err" data-err-for="regTerms" role="alert"></span>
+            </div>
+            <button class="btn btn-brand w-100 justify-content-center" type="submit">Create account <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+            <p class="form-status small mt-3 mb-0" role="status"></p>
+          </form>
+
+          <div class="acc-or">or sign up with</div>
+          <div class="acc-sso">
+            <button class="btn btn-line" type="button"><i class="bi bi-google" aria-hidden="true"></i> Google</button>
+            <button class="btn btn-line" type="button"><i class="bi bi-microsoft" aria-hidden="true"></i> Microsoft</button>
+          </div>
+          <p class="acc-foot-link text-muted-2">Already have an account? <a href="login.html">Log in</a></p>
+        </div>
+      </div>
+
+      <!-- photo side -->
+      <div class="acc-aside">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Three colleagues planning a campaign at a shared desk" width="1200" height="800" fetchpriority="high">
+        <span class="pill acc-badge"><i class="bi bi-lightning-charge" aria-hidden="true"></i> Set up in 2 minutes</span>
+        <div class="acc-glass">
+          <h2 class="h5 mb-3">What you get on day one</h2>
+          <ul class="acc-perks">
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Live spend, revenue and ROAS from every channel in one view</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Creative approvals with comments, no more email threads</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Monthly reports and invoices you can download as PDF</li>
+            <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Direct line to your strategist, replies within 3 hours</li>
+          </ul>
+          <div class="acc-who">
+            <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+            <span><strong>Marcus Reed</strong><br>Account Director at Amplio</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bare-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></span>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/register.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:14 GMT -->
+</html>

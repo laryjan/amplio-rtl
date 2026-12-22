@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/lp-app.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:16 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book a Product Demo | Amplio</title>
+  <meta name="description" content="Landing page for a SaaS product demo with features, screenshots and a booking form.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/lp-app.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Book a Product Demo | Amplio">
+  <meta property="og:description" content="Landing page for a SaaS product demo with features, screenshots and a booking form.">
+  <meta property="og:url" content="https://amplio.example/lp-app.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/lp-app.html",
+          "name": "Book a Product Demo | Amplio",
+          "description": "Landing page for a SaaS product demo with features, screenshots and a booking form.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ LANDING PAGE HEADER (no menu, one action) ============ -->
+<header class="site-header bare-header lp-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+    <div class="d-flex align-items-center gap-2">
+      <a class="lp-phone d-none d-md-inline-flex" href="tel:+14155550142"><i class="bi bi-telephone" aria-hidden="true"></i> +1 415 555 0142</a>
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      <a class="btn btn-brand btn-sm" href="#lp-form">Get started <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO: product demo with a large dashboard mockup (HTML/CSS/SVG) ============ -->
+<section class="hero lp-hero lp-app-hero">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container position-relative">
+    <div class="lp-app-intro text-center">
+      <a class="lp-news-pill reveal" href="#features"><span class="tag lp-tag-brand">New</span>AI weekly summaries are live<i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      <h1 class="reveal" style="--d:.08s">Every channel's revenue in <em class="serif">one live report</em>.</h1>
+      <p class="lead mx-auto reveal" style="--d:.16s">Amplio Insights pulls Google, Meta, TikTok, your store and your CRM into one dashboard the whole team trusts. Set up in 15 minutes, no spreadsheets, no copy and paste.</p>
+      <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 reveal" style="--d:.24s">
+        <a class="btn btn-brand" href="#lp-form">Book a 20-minute demo <i class="bi bi-calendar2-check" aria-hidden="true"></i></a>
+        <a class="btn btn-line" href="#features">See the features</a>
+      </div>
+      <p class="lp-app-fine reveal" style="--d:.3s"><span><i class="bi bi-check2" aria-hidden="true"></i>14-day free trial</span><span><i class="bi bi-check2" aria-hidden="true"></i>No card needed</span><span><i class="bi bi-shield-lock" aria-hidden="true"></i>SOC 2 Type II</span></p>
+    </div>
+
+    <div class="lp-dash-wrap reveal" style="--d:.2s">
+      <span class="lp-dash-glow" aria-hidden="true"></span>
+      <div class="lp-dash" role="img" aria-label="Amplio Insights dashboard for Bloomly: revenue 482,190 dollars, up 18 percent; blended ROAS 4.8; customer acquisition cost 38 dollars; 2,914 orders. Charts show revenue against ad spend for 30 days and revenue by channel.">
+        <div class="lp-dash-top" aria-hidden="true">
+          <span class="lp-dots"><i></i><i></i><i></i></span>
+          <span class="lp-dash-url"><i class="bi bi-lock-fill"></i>insights.amplio.io/bloomly/overview</span>
+          <span class="lp-dash-team"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&amp;fit=crop&amp;w=80&amp;q=80" alt="" width="26" height="26" loading="lazy"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&amp;fit=crop&amp;w=80&amp;q=80" alt="" width="26" height="26" loading="lazy"><b>+3</b></span>
+        </div>
+        <div class="lp-dash-body" aria-hidden="true">
+          <aside class="lp-dash-side">
+            <span class="lp-dash-logo"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="9"/><path d="M7 21c3-8 5-8 7 0s4 8 6 0 4-8 7 0" fill="none" stroke-width="3" stroke-linecap="round"/></svg>Insights</span>
+            <span class="lp-nav is-on"><i class="bi bi-grid-1x2"></i>Overview</span>
+            <span class="lp-nav"><i class="bi bi-diagram-3"></i>Channels</span>
+            <span class="lp-nav"><i class="bi bi-megaphone"></i>Campaigns</span>
+            <span class="lp-nav"><i class="bi bi-people"></i>Customers</span>
+            <span class="lp-nav"><i class="bi bi-file-earmark-bar-graph"></i>Reports</span>
+            <span class="lp-nav"><i class="bi bi-bell"></i>Alerts<em>3</em></span>
+            <div class="lp-side-card"><i class="bi bi-stars"></i><b>Weekly summary</b><small>Ready for Monday</small></div>
+          </aside>
+          <div class="lp-dash-main">
+            <div class="lp-dash-head">
+              <div><small>Bloomly · All channels</small><b>Overview</b></div>
+              <span class="lp-dash-range"><i class="bi bi-calendar3"></i>Last 30 days<i class="bi bi-chevron-down"></i></span>
+              <span class="lp-dash-share"><i class="bi bi-share"></i>Share</span>
+            </div>
+            <div class="lp-kpis">
+              <div class="lp-kpi"><small>Revenue</small><b>$482,190</b><em class="up">+18.2%</em><svg viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 20 L13 17 L26 18 L40 12 L53 13 L66 7 L80 3"/></svg></div>
+              <div class="lp-kpi"><small>Blended ROAS</small><b>4.8x</b><em class="up">+0.6</em><svg viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 16 L13 18 L26 14 L40 15 L53 10 L66 9 L80 6"/></svg></div>
+              <div class="lp-kpi"><small>CAC</small><b>$38.40</b><em class="down">-11%</em><svg viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 5 L13 7 L26 6 L40 11 L53 12 L66 15 L80 18"/></svg></div>
+              <div class="lp-kpi"><small>Orders</small><b>2,914</b><em class="up">+23%</em><svg viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 19 L13 15 L26 16 L40 11 L53 9 L66 10 L80 4"/></svg></div>
+            </div>
+            <div class="lp-dash-grid">
+              <div class="lp-panel">
+                <div class="lp-panel-head"><b>Revenue vs ad spend</b><span class="lp-legend"><i class="is-rev"></i>Revenue<i class="is-spend"></i>Spend</span></div>
+                <svg class="lp-chart" viewBox="0 0 480 170" preserveAspectRatio="none">
+                  <defs><linearGradient id="lpAppGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="stop-brand-2" stop-opacity=".32"/><stop offset="1" class="stop-brand-2" stop-opacity="0"/></linearGradient></defs>
+                  <path class="lp-grid" d="M0 34H480M0 76H480M0 118H480M0 160H480"/>
+                  <g class="lp-bars"><rect x="10" y="128" width="18" height="32" rx="3"/><rect x="50" y="122" width="18" height="38" rx="3"/><rect x="90" y="130" width="18" height="30" rx="3"/><rect x="130" y="118" width="18" height="42" rx="3"/><rect x="170" y="120" width="18" height="40" rx="3"/><rect x="210" y="112" width="18" height="48" rx="3"/><rect x="250" y="116" width="18" height="44" rx="3"/><rect x="290" y="106" width="18" height="54" rx="3"/><rect x="330" y="110" width="18" height="50" rx="3"/><rect x="370" y="100" width="18" height="60" rx="3"/><rect x="410" y="104" width="18" height="56" rx="3"/><rect x="450" y="96" width="18" height="64" rx="3"/></g>
+                  <path d="M0 120 C40 112 60 118 100 104 S160 96 200 84 S260 88 300 66 S370 52 400 46 S450 30 480 22 L480 170 L0 170 Z" fill="url(#lpAppGrad)"/>
+                  <path class="lp-line" d="M0 120 C40 112 60 118 100 104 S160 96 200 84 S260 88 300 66 S370 52 400 46 S450 30 480 22"/>
+                  <circle class="lp-dot" cx="400" cy="46" r="5"/>
+                </svg>
+                <span class="lp-tip"><small>Oct 24</small><b>$21,840</b></span>
+              </div>
+              <div class="lp-panel">
+                <div class="lp-panel-head"><b>Revenue by channel</b></div>
+                <div class="lp-donut-row">
+                  <span class="lp-donut"><span><b>$482k</b><small>total</small></span></span>
+                  <ul class="lp-donut-legend">
+                    <li><i class="c1"></i>Meta<b>38%</b></li>
+                    <li><i class="c2"></i>Google<b>29%</b></li>
+                    <li><i class="c3"></i>TikTok<b>18%</b></li>
+                    <li><i class="c4"></i>Email<b>15%</b></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="lp-panel lp-table">
+              <div class="lp-panel-head"><b>Top campaigns</b><span class="lp-muted">Sorted by revenue</span></div>
+              <div class="lp-tr lp-th"><span>Campaign</span><span>Spend</span><span>Revenue</span><span>ROAS</span></div>
+              <div class="lp-tr"><span><i class="bi bi-meta"></i>Autumn bouquets · Advantage+</span><span>$18,200</span><span>$104,300</span><span><i class="lp-roas" style="--w:92%"></i>5.7x</span></div>
+              <div class="lp-tr"><span><i class="bi bi-google"></i>Brand + same-day delivery</span><span>$9,400</span><span>$61,900</span><span><i class="lp-roas" style="--w:100%"></i>6.6x</span></div>
+              <div class="lp-tr"><span><i class="bi bi-tiktok"></i>Creator unboxing · Spark Ads</span><span>$12,100</span><span>$44,700</span><span><i class="lp-roas" style="--w:56%"></i>3.7x</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="lp-dash-ai float-a" aria-hidden="true">
+        <span class="lp-ai-ic"><i class="bi bi-stars"></i></span>
+        <div><small>AI summary · Monday 8:00</small><p class="mb-0">Meta ROAS rose <b>22%</b> after the creative refresh. Shift $2k from TikTok prospecting to Advantage+.</p>
+        </div>
+      </div>
+      <div class="lp-dash-alert float-b" aria-hidden="true"><i class="bi bi-bell-fill"></i><div><b>TikTok CPA up 18%</b><small>Sent to #growth on Slack</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRATIONS ============ -->
+<section class="lp-integrations">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-3">
+        <p class="lp-int-label mb-0">Connects to the tools <em class="serif">you already use</em>. <span>40+ integrations, two clicks each.</span></p>
+      </div>
+      <div class="col-lg-9">
+        <ul class="lp-int-grid">
+          <li><i class="bi bi-google" aria-hidden="true"></i>Google Ads</li>
+          <li><i class="bi bi-meta" aria-hidden="true"></i>Meta</li>
+          <li><i class="bi bi-tiktok" aria-hidden="true"></i>TikTok</li>
+          <li><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</li>
+          <li><i class="bi bi-microsoft" aria-hidden="true"></i>Microsoft Ads</li>
+          <li><i class="bi bi-youtube" aria-hidden="true"></i>YouTube</li>
+          <li><i class="bi bi-pinterest" aria-hidden="true"></i>Pinterest</li>
+          <li><i class="bi bi-amazon" aria-hidden="true"></i>Amazon</li>
+          <li><i class="bi bi-stripe" aria-hidden="true"></i>Stripe</li>
+          <li><i class="bi bi-slack" aria-hidden="true"></i>Slack</li>
+          <li><i class="bi bi-wordpress" aria-hidden="true"></i>WooCommerce</li>
+          <li class="is-more"><i class="bi bi-plus-lg" aria-hidden="true"></i>29 more</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE TABS ============ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="row align-items-end g-4 section-head mw-100">
+      <div class="col-lg-7"><span class="eyebrow">Features</span><h2>Less time on reports, more time <em class="serif">acting on them</em>.</h2></div>
+      <div class="col-lg-5"><p class="lead mb-0">Teams using Insights save 11 hours a week on average, according to our 2026 customer survey.</p></div>
+    </div>
+
+    <ul class="nav tabs-soft lp-tabs mb-4" role="tablist">
+      <li class="nav-item" role="presentation"><button class="nav-link active" id="lpt-dash" data-bs-toggle="tab" data-bs-target="#lpp-dash" type="button" role="tab" aria-controls="lpp-dash" aria-selected="true"><i class="bi bi-speedometer2" aria-hidden="true"></i>Live dashboards</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" id="lpt-ai" data-bs-toggle="tab" data-bs-target="#lpp-ai" type="button" role="tab" aria-controls="lpp-ai" aria-selected="false"><i class="bi bi-stars" aria-hidden="true"></i>AI summaries</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" id="lpt-portal" data-bs-toggle="tab" data-bs-target="#lpp-portal" type="button" role="tab" aria-controls="lpp-portal" aria-selected="false"><i class="bi bi-person-badge" aria-hidden="true"></i>Client portals</button></li>
+      <li class="nav-item" role="presentation"><button class="nav-link" id="lpt-alert" data-bs-toggle="tab" data-bs-target="#lpp-alert" type="button" role="tab" aria-controls="lpp-alert" aria-selected="false"><i class="bi bi-bell" aria-hidden="true"></i>Smart alerts</button></li>
+    </ul>
+
+    <div class="tab-content lp-tab-content">
+      <div class="tab-pane fade show active" id="lpp-dash" role="tabpanel" aria-labelledby="lpt-dash" tabindex="0">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5">
+            <h3 class="lp-feat-title mb-3">Numbers that match your bank account</h3>
+            <p class="text-muted-2">Insights de-duplicates conversions across platforms and checks them against real orders, so Meta and Google stop taking credit for the same sale.</p>
+            <ul class="lp-checks mt-4 mb-0">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Data refreshes every 15 minutes</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Blended ROAS, CAC and payback in one view</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Drag and drop widgets, no SQL</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <div class="lp-feat-art">
+              <figure class="lp-feat-photo ph m-0"><img src="https://images.unsplash.com/photo-1554774853-719586f82d77?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A marketing manager checking the live dashboard on his laptop in a bright office" width="900" height="640" loading="lazy"></figure>
+              <div class="lp-feat-card float-a" aria-hidden="true"><small>Live · updated 2 min ago</small><b>$16,240</b><span>revenue today</span><svg viewBox="0 0 120 30" preserveAspectRatio="none"><path d="M0 26 L20 22 L40 24 L60 15 L80 16 L100 8 L120 4"/></svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="lpp-ai" role="tabpanel" aria-labelledby="lpt-ai" tabindex="0">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5">
+            <h3 class="lp-feat-title mb-3">A Monday briefing written for you</h3>
+            <p class="text-muted-2">Every week Insights reads your numbers and writes a plain-English summary: what moved, why, and what to try next. Edit it, then send it to the team or the client.</p>
+            <ul class="lp-checks mt-4 mb-0">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Links every claim to the chart behind it</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Writes in your brand's tone of voice</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Your data is never used to train models</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <div class="lp-ai-doc" aria-hidden="true">
+              <div class="lp-ai-doc-head"><span class="lp-ai-ic"><i class="bi bi-stars"></i></span><div><b>Weekly summary · Bloomly</b><small>Generated Monday, 8:00 · 6 data sources</small></div><span class="tag">Draft</span></div>
+              <p><b>Revenue grew 12% week over week</b> to $118,400, driven by the new autumn bouquet creatives on Meta.</p>
+              <p><mark>Meta ROAS rose from 4.1x to 5.0x</mark> after Tuesday's creative refresh. The two unboxing videos now take 61% of spend.</p>
+              <p>TikTok CPA climbed 18% as frequency passed 3.2. <mark class="is-warn">Consider pausing the two oldest ads</mark> and moving $2,000 to Advantage+.</p>
+              <div class="lp-ai-src"><span><i class="bi bi-meta"></i>Meta</span><span><i class="bi bi-google"></i>Google Ads</span><span><i class="bi bi-tiktok"></i>TikTok</span><span><i class="bi bi-bag"></i>Store orders</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="lpp-portal" role="tabpanel" aria-labelledby="lpt-portal" tabindex="0">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5">
+            <h3 class="lp-feat-title mb-3">Client portals with your logo on them</h3>
+            <p class="text-muted-2">Agencies give each client a branded portal on their own domain. Clients see live results whenever they like, and you stop building slide decks at midnight.</p>
+            <ul class="lp-checks mt-4 mb-0">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Custom domain, logo and colours</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Choose exactly which metrics each client sees</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Scheduled PDF reports by e-mail</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <div class="lp-feat-art">
+              <figure class="lp-feat-photo ph m-0"><img src="https://images.unsplash.com/photo-1629904853716-f0bc54eea481?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="An agency team working at their desks in an open studio" width="900" height="640" loading="lazy"></figure>
+              <div class="lp-portal float-b" aria-hidden="true">
+                <div class="lp-portal-head"><span class="lp-portal-logo"><i class="bi bi-flower1"></i></span><div><b>Bloomly</b><small>reports.youragency.com</small></div>
+                </div>
+                <div class="lp-portal-row"><span>This month</span><b>$118.4k</b></div>
+                <div class="lp-portal-row"><span>vs. target</span><b class="is-up">104%</b></div>
+                <span class="lp-portal-btn"><i class="bi bi-download"></i>October report.pdf</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="lpp-alert" role="tabpanel" aria-labelledby="lpt-alert" tabindex="0">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5">
+            <h3 class="lp-feat-title mb-3">Know before the budget burns</h3>
+            <p class="text-muted-2">Set a rule once and Insights watches every campaign around the clock. When something breaks, the right person hears about it in Slack, e-mail or SMS.</p>
+            <ul class="lp-checks mt-4 mb-0">
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Spend, CPA, ROAS and tracking alerts</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Anomaly detection that learns your weekly rhythm</li>
+              <li><i class="bi bi-check-lg" aria-hidden="true"></i>Quiet hours and per-client routing</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <div class="lp-alerts" aria-hidden="true">
+              <div class="lp-alerts-head"><i class="bi bi-slack"></i><b>#growth-alerts</b><small>Today</small></div>
+              <div class="lp-alert-msg is-red"><span class="lp-alert-ic"><i class="bi bi-exclamation-triangle-fill"></i></span><div><b>Tracking stopped on checkout</b><p>No purchase events from bloomly.com for 47 minutes. Last change: theme update at 09:12.</p><small>09:59 · assigned to Marcus</small></div>
+              </div>
+              <div class="lp-alert-msg is-amber"><span class="lp-alert-ic"><i class="bi bi-graph-up-arrow"></i></span><div><b>TikTok CPA up 18% today</b><p>Frequency hit 3.2 on "Creator unboxing". Suggested: rotate in two new creatives.</p><small>11:20 · assigned to Aiko</small></div>
+              </div>
+              <div class="lp-alert-msg is-green"><span class="lp-alert-ic"><i class="bi bi-trophy-fill"></i></span><div><b>New record day for Meta</b><p>$9,870 revenue at 6.1x ROAS. The autumn bouquet ad set is pacing 40% ahead.</p><small>17:45</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUSTOMER QUOTE ============ -->
+<section class="pb-5">
+  <div class="container">
+    <div class="lp-app-quote reveal">
+      <div class="lp-app-quote-photo ph"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Clara Jensen, CMO at Bloomly" width="600" height="700" loading="lazy"></div>
+      <figure class="lp-app-quote-body m-0">
+        <i class="bi bi-quote lp-q-mark" aria-hidden="true"></i>
+        <blockquote>“We used to spend every Monday morning arguing about whose numbers were right. Now the report is waiting when we open our laptops, and the arguing is about what to do next.”</blockquote>
+        <figcaption><strong>Clara Jensen</strong><span>CMO, Bloomly</span></figcaption>
+        <ul class="lp-app-quote-stats">
+          <li><b>11 h</b><span>saved every week</span></li>
+          <li><b>-23%</b><span>blended CAC in 4 months</span></li>
+          <li><b>15 min</b><span>to connect 6 sources</span></li>
+        </ul>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING TEASER ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head text-center mx-auto"><span class="eyebrow">Pricing</span><h2>Simple plans, <em class="serif">no seat fees</em>.</h2>
+      <p class="lead mx-auto mt-3" style="max-width:36rem">Invite your whole team and every client. All plans start with a 14-day free trial.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-4">
+        <div class="card-soft plan reveal">
+          <h3 class="h4">Starter</h3>
+          <p class="text-muted-2 small">For one brand finding its feet</p>
+          <div class="price">$49<small> /month</small></div>
+          <ul>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>5 data sources</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>3 dashboards</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Weekly AI summary</li>
+          </ul>
+          <a class="btn btn-line" href="#lp-form">Book a demo</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card-soft plan featured reveal" style="--d:.08s">
+          <div class="d-flex justify-content-between align-items-center"><h3 class="h4 mb-0">Growth</h3><span class="badge-pop">Most popular</span></div>
+          <p class="small mt-2">For teams spending $20k+ a month</p>
+          <div class="price">$149<small> /month</small></div>
+          <ul>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Unlimited data sources</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Unlimited dashboards and alerts</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Daily AI summaries</li>
+          </ul>
+          <a class="btn btn-brand" href="#lp-form">Book a demo</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card-soft plan reveal" style="--d:.16s">
+          <h3 class="h4">Agency</h3>
+          <p class="text-muted-2 small">For agencies with 5 to 100 clients</p>
+          <div class="price">$399<small> /month</small></div>
+          <ul>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Everything in Growth</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Branded client portals</li>
+            <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Custom domain and PDF reports</li>
+          </ul>
+          <a class="btn btn-line" href="#lp-form">Book a demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO BOOKING ============ -->
+<section class="section bg-surface-2" id="lp-form">
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-5">
+        <span class="eyebrow">Book a demo</span>
+        <h2 class="mb-3">See it with <em class="serif">your own data</em>.</h2>
+        <p class="text-muted-2 mb-4">Twenty minutes on a video call. We connect one of your ad accounts live, so you see your real numbers, not a demo store.</p>
+        <div class="lp-host card-soft">
+          <img class="avatar avatar-lg" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="" width="64" height="64" loading="lazy">
+          <div><strong>Leo Brandt</strong><small>Product specialist, your demo host</small></div>
+        </div>
+        <ol class="lp-steps">
+          <li><span>1</span><div><b>Pick a time</b><small>Choose a day and slot that suits you.</small></div></li>
+          <li><span>2</span><div><b>Get the invite</b><small>A calendar invite and video link within the hour.</small></div></li>
+          <li><span>3</span><div><b>See your numbers</b><small>Leave with a trial workspace already set up.</small></div></li>
+        </ol>
+      </div>
+      <div class="col-lg-7">
+        <div class="card-soft lp-form-card">
+          <h3 class="mb-1">Book your 20-minute demo</h3>
+          <p class="text-muted-2 small mb-4">Monday to Friday, 9:00 to 17:00 in your time zone.</p>
+          <!-- Sends through assets/php/contact.php (edit the address there) -->
+          <form class="js-contact form-soft" action="https://netmakers.pl/amplio-wm/assets/php/contact.php" method="post" data-redirect="thank-you.html" novalidate>
+            <input type="hidden" name="started" value="">
+            <input type="hidden" name="form" value="Demo request: Amplio Insights (lp-app)">
+            <div class="hp-field" aria-hidden="true"><label for="appWebsite">Website</label><input type="text" id="appWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label" for="appName">Your name</label><input class="form-control" id="appName" name="name" autocomplete="name" required></div>
+              <div class="col-md-6"><label class="form-label" for="appEmail">Work email</label><input class="form-control" type="email" id="appEmail" name="email" autocomplete="email" required></div>
+              <div class="col-md-6"><label class="form-label" for="appCompany">Company</label><input class="form-control" id="appCompany" name="company" autocomplete="organization" required></div>
+              <div class="col-md-6"><label class="form-label" for="appRole">Your role</label><select class="form-select" id="appRole" name="role">
+                  <option value="">Choose one</option>
+                  <option>Founder or CEO</option>
+                  <option>Marketing lead</option>
+                  <option>Analyst</option>
+                  <option>Agency owner</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="col-md-6"><label class="form-label" for="appDate">Preferred day</label><input class="form-control" type="date" id="appDate" name="date" data-lp-min-today required></div>
+              <div class="col-md-6"><label class="form-label" for="appTime">Preferred time</label><select class="form-select" id="appTime" name="time" required>
+                  <option value="">Choose a slot</option>
+                  <option>9:00 to 9:20</option>
+                  <option>11:00 to 11:20</option>
+                  <option>13:30 to 13:50</option>
+                  <option>15:00 to 15:20</option>
+                  <option>16:30 to 16:50</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <fieldset><legend class="form-label">What will you report on?</legend>
+                  <div class="chip-check">
+                    <input type="radio" class="btn-check" name="service" id="appS1" value="Our own brand" checked><label class="btn" for="appS1">Our own brand</label>
+                    <input type="radio" class="btn-check" name="service" id="appS2" value="Several brands"><label class="btn" for="appS2">Several brands</label>
+                    <input type="radio" class="btn-check" name="service" id="appS3" value="Agency clients"><label class="btn" for="appS3">Agency clients</label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="col-12">
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="appConsent" name="consent" value="yes" required><label class="form-check-label small" for="appConsent">Amplio may contact me about this demo, as described in the <a href="privacy.html">privacy policy</a>.</label></div>
+              </div>
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3"><button class="btn btn-brand" type="submit">Book my demo <i class="bi bi-calendar2-check" aria-hidden="true"></i></button><p class="form-status small" role="status"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bare-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></span>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+<!-- Floating chat button: change the number (international format, digits only) or delete this line -->
+<a class="chat-float" href="https://wa.me/14150000000?text=Hi%20Amplio%2C%20I%27d%20like%20to%20talk%20about%20my%20marketing" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i><span>Chat with us</span></a>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/lp-app.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:16 GMT -->
+</html>

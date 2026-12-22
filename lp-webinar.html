@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/lp-webinar.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Live Webinar Registration | Amplio</title>
+  <meta name="description" content="Landing page for a live webinar with speakers, agenda and a countdown to the start.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/lp-webinar.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Live Webinar Registration | Amplio">
+  <meta property="og:description" content="Landing page for a live webinar with speakers, agenda and a countdown to the start.">
+  <meta property="og:url" content="https://amplio.example/lp-webinar.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/lp-webinar.html",
+          "name": "Live Webinar Registration | Amplio",
+          "description": "Landing page for a live webinar with speakers, agenda and a countdown to the start.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ LANDING PAGE HEADER (no menu, one action) ============ -->
+<header class="site-header bare-header lp-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+    <div class="d-flex align-items-center gap-2">
+      <a class="lp-phone d-none d-md-inline-flex" href="tel:+14155550142"><i class="bi bi-telephone" aria-hidden="true"></i> +1 415 555 0142</a>
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      <a class="btn btn-brand btn-sm" href="#lp-form">Get started <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO: live webinar, dark stage with countdown ============ -->
+<section class="hero lp-web-hero bg-ink">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container position-relative">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-6">
+        <span class="lp-live reveal"><span class="lp-live-dot" aria-hidden="true"></span>Live webinar · Free</span>
+        <h1 class="reveal" style="--d:.08s">Scaling paid social past <em class="serif">$50k a month</em>.</h1>
+        <p class="lead reveal" style="--d:.16s">A 60-minute working session with the three people who manage $1.4M a month on Meta and TikTok for Bloomly, Voltra and Lunaria. Real accounts on screen, live Q&amp;A at the end.</p>
+        <ul class="lp-web-meta reveal" style="--d:.2s">
+          <li><i class="bi bi-calendar-event" aria-hidden="true"></i>Thursday, November 12, 2026</li>
+          <li><i class="bi bi-clock" aria-hidden="true"></i>17:00 CET · 11:00 ET · 8:00 PT</li>
+          <li><i class="bi bi-hourglass-split" aria-hidden="true"></i>60 min + Q&amp;A</li>
+        </ul>
+        <div class="lp-web-countbox reveal" style="--d:.26s">
+          <p class="lp-web-countlabel mb-2" id="lpWebNote">Doors open in</p>
+          <ul class="res-count lp-web-count" data-res-countdown="2026-11-12T16:00:00Z" data-res-note="#lpWebNote" aria-label="Time left until the webinar starts">
+            <li><b data-unit="days">00</b><span>Days</span></li>
+            <li><b data-unit="hours">00</b><span>Hours</span></li>
+            <li><b data-unit="minutes">00</b><span>Min</span></li>
+            <li><b data-unit="seconds">00</b><span>Sec</span></li>
+          </ul>
+        </div>
+        <div class="d-flex flex-wrap gap-3 mt-4 reveal" style="--d:.32s">
+          <a class="btn btn-brand" href="#lp-form">Save my free seat <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+          <a class="btn lp-btn-ghost" href="#agenda">See the agenda</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="lp-web-art reveal" style="--d:.12s">
+          <div class="lp-web-window">
+            <div class="lp-web-bar" aria-hidden="true">
+              <span class="lp-web-rec"><i></i>Live</span>
+              <span class="text-truncate">Scaling paid social past $50k a month</span>
+              <span class="lp-web-viewers"><i class="bi bi-eye"></i>412</span>
+            </div>
+            <figure class="lp-web-stage ph m-0"><img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Nadia Okafor presenting a campaign breakdown in front of a whiteboard" width="900" height="600" fetchpriority="high">
+              <figcaption class="lp-web-name" aria-hidden="true">Nadia Okafor · Amplio</figcaption>
+            </figure>
+            <div class="lp-web-tiles" aria-hidden="true">
+              <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&amp;fit=crop&amp;w=300&amp;q=80" alt="" width="300" height="200" loading="lazy"><figcaption>Marcus</figcaption>
+              </figure>
+              <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?auto=format&amp;fit=crop&amp;w=300&amp;q=80" alt="" width="300" height="200" loading="lazy"><figcaption>Aiko</figcaption>
+              </figure>
+              <div class="lp-web-slide"><b>CPA by spend level</b><svg viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L20 30 L40 31 L60 20 L80 16 L100 8"/></svg></div>
+            </div>
+          </div>
+          <div class="lp-web-chat float-a" aria-hidden="true">
+            <img class="avatar" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="36" height="36" loading="lazy">
+            <div><small>Hannah · Lunaria</small><p class="mb-0">How many creatives per ad set once you pass $2k a day?</p></div>
+          </div>
+          <div class="lp-web-react float-b" aria-hidden="true"><i class="bi bi-heart-fill"></i><i class="bi bi-hand-thumbs-up-fill"></i><span>+128</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT YOU WILL LEARN ============ -->
+<section class="section">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-5">
+        <figure class="lp-learn-photo ph m-0 reveal"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A full room watching a marketing talk on a large screen" width="900" height="1100" loading="lazy">
+          <figcaption><b>2,900+</b> marketers joined our last four sessions</figcaption>
+        </figure>
+      </div>
+      <div class="col-lg-7">
+        <span class="eyebrow">What you will learn</span>
+        <h2 class="mb-4">Four things you can use <em class="serif">on Friday</em>.</h2>
+        <ol class="lp-learn">
+          <li class="reveal"><span>1</span><div>
+              <h3>Why CPA jumps at $1k a day, and how to stop it</h3>
+              <p>The three signals we watch before raising a budget, and the 20% rule that keeps learning phases short.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.06s"><span>2</span><div>
+              <h3>An account structure built for scale</h3>
+              <p>One prospecting campaign, one retargeting campaign, and why we deleted the other 31 for Voltra.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.12s"><span>3</span><div>
+              <h3>A creative engine for a small team</h3>
+              <p>How two people ship 30 new ads a month with creators, templates and a weekly kill list.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:.18s"><span>4</span><div>
+              <h3>Reporting that your CFO believes</h3>
+              <p>Blended CAC, holdout tests and the one-page report we send to every client on Monday.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPEAKERS ============ -->
+<section class="section bg-surface-2">
+  <div class="container">
+    <div class="row align-items-end g-4 section-head mw-100">
+      <div class="col-lg-7"><span class="eyebrow">Your hosts</span><h2>People who spend the money, <em class="serif">every day</em>.</h2></div>
+      <div class="col-lg-5">
+        <p class="lead mb-0">No guest panel of strangers. Three practitioners from the Amplio paid social team, with the accounts to prove it.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <article class="lp-speaker reveal">
+          <figure class="lp-speaker-img ph m-0"><img src="https://images.unsplash.com/photo-1573497161161-c3e73707e25c?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Nadia Okafor" width="700" height="880" loading="lazy"><span class="lp-speaker-role">Host</span></figure>
+          <h3>Nadia Okafor</h3>
+          <p class="lp-speaker-job">Partner, Head of Growth at Amplio</p>
+          <p class="text-muted-2 mb-0">Built the paid team at Hexaloop to $1.2M a month. Talks about budgets, structure and what to cut first.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="lp-speaker reveal" style="--d:.08s">
+          <figure class="lp-speaker-img ph m-0"><img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Marcus Hale" width="700" height="880" loading="lazy"><span class="lp-speaker-role">Speaker</span></figure>
+          <h3>Marcus Hale</h3>
+          <p class="lp-speaker-job">Lead Media Buyer, Meta and TikTok</p>
+          <p class="text-muted-2 mb-0">Runs $600k a month across nine e-commerce accounts. Will rebuild an account structure live on screen.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="lp-speaker reveal" style="--d:.16s">
+          <figure class="lp-speaker-img ph m-0"><img src="https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Aiko Tanaka" width="700" height="880" loading="lazy"><span class="lp-speaker-role">Speaker</span></figure>
+          <h3>Aiko Tanaka</h3>
+          <p class="lp-speaker-job">Creative Director, Performance</p>
+          <p class="text-muted-2 mb-0">Briefs 120 creators a quarter. Brings the hook library and the brief template the team uses every week.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AGENDA TIMELINE ============ -->
+<section class="section" id="agenda">
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <div class="lp-agenda-aside">
+          <span class="eyebrow">Agenda</span>
+          <h2 class="mb-3">Sixty minutes, <em class="serif">no filler</em>.</h2>
+          <p class="text-muted-2">Times are in Central European Time. Everyone who registers gets the recording, the slides and our creative testing sheet the next morning.</p>
+          <div class="card-soft lp-agenda-card">
+            <i class="bi bi-camera-video" aria-hidden="true"></i>
+            <div><strong>Can't make it live?</strong><small>Register anyway. The replay lands in your inbox within 24 hours.</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <ol class="lp-timeline">
+          <li class="reveal"><time>17:00</time><div class="lp-tl-body">
+              <h3>Welcome and the numbers behind $1.4M a month</h3>
+              <p>Where the money goes, what it returns, and the three mistakes we see in almost every new account.</p><span class="lp-tl-who"><img class="avatar" src="https://images.unsplash.com/photo-1573497161161-c3e73707e25c?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="32" height="32" loading="lazy">Nadia</span></div>
+          </li>
+          <li class="reveal"><time>17:08</time><div class="lp-tl-body">
+              <h3>An account structure that survives scale</h3>
+              <p>Consolidation, budget rules and how to raise spend without resetting learning.</p><span class="lp-tl-who"><img class="avatar" src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="32" height="32" loading="lazy">Marcus</span></div>
+          </li>
+          <li class="reveal"><time>17:22</time><div class="lp-tl-body">
+              <h3>The creative engine: 30 ads a month on a small team</h3>
+              <p>Hooks, creator briefs and the weekly kill list, with real ads and their numbers.</p><span class="lp-tl-who"><img class="avatar" src="https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="32" height="32" loading="lazy">Aiko</span></div>
+          </li>
+          <li class="reveal is-hot"><time>17:38</time><div class="lp-tl-body">
+              <h3>Live teardown of two attendee accounts <span class="tag lp-tag-brand">Fan favourite</span></h3>
+              <p>Submit your account when you register. We pick two and fix them on screen.</p><span class="lp-tl-who"><span class="avatar-stack"><img class="avatar" src="https://images.unsplash.com/photo-1573497161161-c3e73707e25c?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="32" height="32" loading="lazy"><img class="avatar" src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="32" height="32" loading="lazy"></span>Nadia and Marcus</span></div>
+          </li>
+          <li class="reveal"><time>17:50</time><div class="lp-tl-body">
+              <h3>Open Q&amp;A</h3>
+              <p>Every question gets answered, live or in the follow-up e-mail.</p><span class="lp-tl-who"><i class="bi bi-chat-dots" aria-hidden="true"></i>All three hosts</span></div>
+          </li>
+          <li class="reveal"><time>18:00</time><div class="lp-tl-body">
+              <h3>Wrap-up and templates</h3>
+              <p>The checklist, the reporting sheet and an optional 20-minute account review for attendees.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHO IT'S FOR ============ -->
+<section class="pb-5 lp-for">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="lp-fit is-yes reveal">
+          <h2 class="h3 mb-4"><i class="bi bi-check2-circle" aria-hidden="true"></i> This is for you if</h2>
+          <ul>
+            <li>You spend $10k or more a month on Meta or TikTok and want to double it</li>
+            <li>Your cost per purchase climbs every time you raise the budget</li>
+            <li>You run marketing in-house or at a small agency, and you buy media yourself</li>
+            <li>You need a creative process that does not depend on one designer</li>
+          </ul>
+          <div class="lp-fit-roles" role="group" aria-label="Typical attendees">
+            <span class="tag">E-commerce founders</span><span class="tag">Heads of growth</span><span class="tag">Media buyers</span><span class="tag">Agency owners</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="lp-fit is-no card-soft reveal" style="--d:.08s">
+          <h2 class="h3 mb-4"><i class="bi bi-x-circle" aria-hidden="true"></i> Probably not for you if</h2>
+          <ul>
+            <li>You have not launched paid ads yet</li>
+            <li>You are looking for organic social or influencer tips</li>
+            <li>You want a 60-minute sales pitch (we promise this is not one)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGISTRATION ============ -->
+<section class="section lp-web-reg" id="lp-form">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-5">
+        <span class="eyebrow">Registration</span>
+        <h2 class="mb-3">Save your <em class="serif">free seat</em>.</h2>
+        <p class="text-muted-2 mb-4">We cap the room at 500 people so every question gets an answer.</p>
+        <div class="lp-seats">
+          <div class="d-flex justify-content-between small fw-semibold mb-2"><span>388 of 500 seats taken</span><span>78%</span></div>
+          <div class="lp-seats-bar" role="progressbar" aria-label="Seats taken" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"><span style="width:78%"></span></div>
+        </div>
+        <p class="lp-reg-countlabel mt-4 mb-2" id="lpRegNote">Doors open in</p>
+        <ul class="res-count lp-reg-count" data-res-countdown="2026-11-12T16:00:00Z" data-res-note="#lpRegNote" aria-label="Time left until the webinar starts">
+          <li><b data-unit="days">00</b><span>Days</span></li>
+          <li><b data-unit="hours">00</b><span>Hours</span></li>
+          <li><b data-unit="minutes">00</b><span>Min</span></li>
+          <li><b data-unit="seconds">00</b><span>Sec</span></li>
+        </ul>
+        <ul class="lp-perks">
+          <li><i class="bi bi-file-earmark-slides" aria-hidden="true"></i>Slides and recording the next morning</li>
+          <li><i class="bi bi-table" aria-hidden="true"></i>Our creative testing sheet (Google Sheets)</li>
+          <li><i class="bi bi-person-video3" aria-hidden="true"></i>Optional 20-minute account review</li>
+        </ul>
+      </div>
+      <div class="col-lg-7">
+        <div class="card-soft lp-form-card">
+          <h3 class="mb-1">Register for the webinar</h3>
+          <p class="text-muted-2 small mb-4">Thursday, November 12 · 17:00 CET · free</p>
+          <!-- Sends through assets/php/contact.php (edit the address there) -->
+          <form class="js-contact form-soft" action="https://netmakers.pl/amplio-wm/assets/php/contact.php" method="post" data-redirect="thank-you.html" novalidate>
+            <input type="hidden" name="started" value="">
+            <input type="hidden" name="form" value="Webinar: Scaling paid social past $50k a month">
+            <input type="hidden" name="webinar" value="Scaling paid social past $50k a month · 2026-11-12 17:00 CET">
+            <div class="hp-field" aria-hidden="true"><label for="webWebsite">Website</label><input type="text" id="webWebsite" name="website" tabindex="-1" autocomplete="off"></div>
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label" for="webName">Your name</label><input class="form-control" id="webName" name="name" autocomplete="name" required></div>
+              <div class="col-md-6"><label class="form-label" for="webEmail">Work email</label><input class="form-control" type="email" id="webEmail" name="email" autocomplete="email" required></div>
+              <div class="col-md-6"><label class="form-label" for="webCompany">Company</label><input class="form-control" id="webCompany" name="company" autocomplete="organization"></div>
+              <div class="col-md-6"><label class="form-label" for="webRole">Your role</label><select class="form-select" id="webRole" name="role" required>
+                  <option value="">Choose one</option>
+                  <option>Founder or owner</option>
+                  <option>Head of marketing or growth</option>
+                  <option>Media buyer</option>
+                  <option>Agency</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <fieldset><legend class="form-label">Monthly paid social spend</legend>
+                  <div class="chip-check">
+                    <input type="radio" class="btn-check" name="budget" id="webB1" value="Under $10k" checked><label class="btn" for="webB1">Under $10k</label>
+                    <input type="radio" class="btn-check" name="budget" id="webB2" value="$10k to $50k"><label class="btn" for="webB2">$10k to $50k</label>
+                    <input type="radio" class="btn-check" name="budget" id="webB3" value="$50k to $200k"><label class="btn" for="webB3">$50k to $200k</label>
+                    <input type="radio" class="btn-check" name="budget" id="webB4" value="Over $200k"><label class="btn" for="webB4">Over $200k</label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="col-12">
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="webConsent" name="consent" value="yes" required><label class="form-check-label small" for="webConsent">Send me the joining link, reminders and the replay, as described in the <a href="privacy.html">privacy policy</a>.</label></div>
+              </div>
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3"><button class="btn btn-brand" type="submit">Save my seat <i class="bi bi-arrow-right" aria-hidden="true"></i></button><p class="form-status small" role="status"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bare-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></span>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+<!-- Floating chat button: change the number (international format, digits only) or delete this line -->
+<a class="chat-float" href="https://wa.me/14150000000?text=Hi%20Amplio%2C%20I%27d%20like%20to%20talk%20about%20my%20marketing" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i><span>Chat with us</span></a>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/lp-webinar.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+</html>

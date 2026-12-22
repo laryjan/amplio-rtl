@@ -1,0 +1,1853 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/elements.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:35 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UI Elements | Amplio</title>
+  <meta name="description" content="Every component in the Amplio template: buttons, cards, forms, tables, alerts, tabs and more.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/elements.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="UI Elements | Amplio">
+  <meta property="og:description" content="Every component in the Amplio template: buttons, cards, forms, tables, alerts, tabs and more.">
+  <meta property="og:url" content="https://amplio.example/elements.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/elements.html",
+          "name": "UI Elements | Amplio",
+          "description": "Every component in the Amplio template: buttons, cards, forms, tables, alerts, tabs and more.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://amplio.example/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "UI elements",
+              "item": "https://amplio.example/elements.html"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+
+    <nav class="main-nav nav d-flex" aria-label="Main">
+      <div class="dropdown">
+        <a class="nav-link dropdown-toggle" href="index.html" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Home</a>
+        <div class="dropdown-menu dropdown-homes has-two">
+          <div>
+            <h6>Home pages</h6>
+            <ul>
+              <li><a class="dropdown-item" href="index.html"><span class="home-no">1</span><span><strong>Home 1</strong><small>Full photo cover</small></span></a></li>
+              <li><a class="dropdown-item" href="index-2.html"><span class="home-no">2</span><span><strong>Home 2</strong><small>Arch photo</small></span></a></li>
+              <li><a class="dropdown-item" href="index-3.html"><span class="home-no">3</span><span><strong>Home 3</strong><small>Big type</small></span></a></li>
+              <li><a class="dropdown-item" href="index-4.html"><span class="home-no">4</span><span><strong>Home 4</strong><small>Bento grid</small></span></a></li>
+              <li><a class="dropdown-item" href="index-5.html"><span class="home-no">5</span><span><strong>Home 5</strong><small>Video showreel</small></span></a></li>
+              <li><a class="dropdown-item" href="index-6.html"><span class="home-no">6</span><span><strong>Home 6</strong><small>Dark neon</small></span></a></li>
+              <li><a class="dropdown-item" href="index-7.html"><span class="home-no">7</span><span><strong>Home 7</strong><small>SEO agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-8.html"><span class="home-no">8</span><span><strong>Home 8</strong><small>Freelancer</small></span></a></li>
+              <li><a class="dropdown-item" href="index-9.html"><span class="home-no">9</span><span><strong>Home 9</strong><small>Hero slider</small></span></a></li>
+              <li><a class="dropdown-item" href="index-10.html"><span class="home-no">10</span><span><strong>Home 10</strong><small>Social &amp; creators</small></span></a></li>
+              <li><a class="dropdown-item" href="index-11.html"><span class="home-no">11</span><span><strong>Home 11</strong><small>SaaS growth</small></span></a></li>
+              <li><a class="dropdown-item" href="index-12.html"><span class="home-no">12</span><span><strong>Home 12</strong><small>PPC agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-13.html"><span class="home-no">13</span><span><strong>Home 13</strong><small>Local business</small></span></a></li>
+              <li><a class="dropdown-item" href="index-14.html"><span class="home-no">14</span><span><strong>Home 14</strong><small>AI marketing</small></span></a></li>
+              <li><a class="dropdown-item" href="index-15.html"><span class="home-no">15</span><span><strong>Home 15</strong><small>Branding studio</small></span></a></li>
+              <li><a class="dropdown-item" href="index-16.html"><span class="home-no">16</span><span><strong>Home 16</strong><small>Web agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-17.html"><span class="home-no">17</span><span><strong>Home 17</strong><small>E-commerce growth</small></span></a></li>
+              <li><a class="dropdown-item" href="index-18.html"><span class="home-no">18</span><span><strong>Home 18</strong><small>B2B lead gen</small></span></a></li>
+              <li><a class="dropdown-item" href="index-19.html"><span class="home-no">19</span><span><strong>Home 19</strong><small>Video studio</small></span></a></li>
+              <li><a class="dropdown-item" href="index-20.html"><span class="home-no">20</span><span><strong>Home 20</strong><small>PR agency</small></span></a></li>
+              <li><a class="dropdown-item" href="index-21.html"><span class="home-no">21</span><span><strong>Home 21</strong><small>Real estate</small></span></a></li>
+              <li><a class="dropdown-item" href="index-22.html"><span class="home-no">22</span><span><strong>Home 22</strong><small>Healthcare</small></span></a></li>
+              <li><a class="dropdown-item" href="index-23.html"><span class="home-no">23</span><span><strong>Home 23</strong><small>Education</small></span></a></li>
+              <li><a class="dropdown-item" href="index-24.html"><span class="home-no">24</span><span><strong>Home 24</strong><small>Events</small></span></a></li>
+            </ul>
+          </div>
+          <div>
+            <h6>One-page</h6>
+            <ul>
+              <li><a class="dropdown-item" href="onepage.html"><span class="home-no">1</span><span><strong>One-page 1</strong><small>Photo cover</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-2.html"><span class="home-no">2</span><span><strong>One-page 2</strong><small>Arch photo</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-3.html"><span class="home-no">3</span><span><strong>One-page 3</strong><small>Big type</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-4.html"><span class="home-no">4</span><span><strong>One-page 4</strong><small>Bento grid</small></span></a></li>
+              <li><a class="dropdown-item" href="onepage-5.html"><span class="home-no">5</span><span><strong>One-page 5</strong><small>Video hero</small></span></a></li>
+            </ul>
+            <h6 class="mt-3">Direction</h6>
+            <ul>
+              <li><a class="dropdown-item" href="https://netmakers.pl/amplio-wm/elements.html" data-dir-switch><span class="home-no"><i class="bi bi-translate" aria-hidden="true"></i></span><span><strong>LTR version</strong><small>Left-to-right layout</small></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="dropdown position-static">
+        <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Services</a>
+        <div class="dropdown-menu mega-menu">
+          <div>
+            <div class="mega-grid">
+              <a class="mega-item" href="service-details.html"><span class="mega-ico"><i class="bi bi-search" aria-hidden="true"></i></span><span><strong>SEO &amp; content</strong><small>Rank for the searches that buy</small></span></a>
+              <a class="mega-item" href="service-details-2.html"><span class="mega-ico"><i class="bi bi-bullseye" aria-hidden="true"></i></span><span><strong>Paid media</strong><small>Google, Meta, TikTok, LinkedIn</small></span></a>
+              <a class="mega-item" href="services.html"><span class="mega-ico"><i class="bi bi-chat-heart" aria-hidden="true"></i></span><span><strong>Social media</strong><small>Content, community, creators</small></span></a>
+              <a class="mega-item" href="services.html"><span class="mega-ico"><i class="bi bi-palette2" aria-hidden="true"></i></span><span><strong>Brand &amp; creative</strong><small>Identity and ad creative</small></span></a>
+              <a class="mega-item" href="services.html"><span class="mega-ico"><i class="bi bi-envelope-paper-heart" aria-hidden="true"></i></span><span><strong>Email &amp; CRM</strong><small>Lifecycle flows that sell</small></span></a>
+              <a class="mega-item" href="services.html"><span class="mega-ico"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></span><span><strong>Analytics &amp; CRO</strong><small>Tracking, tests, dashboards</small></span></a>
+            </div>
+            <div class="mega-foot">
+              <a href="services.html">All services <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <a href="services-2.html">Services grid <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <a class="mega-promo" href="free-audit.html">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="" width="600" height="400" loading="lazy">
+            <span class="mega-promo-body"><span class="tag">Free</span><strong>Growth audit in 30 minutes</strong><small>Three fixes you can ship this month.</small><span class="link-arrow">Book yours <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></span>
+          </a>
+        </div>
+      </div>
+      <div class="dropdown position-static">
+        <a class="nav-link dropdown-toggle active" aria-current="page" href="#" role="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Pages</a>
+        <div class="dropdown-menu mega-menu mega-pages">
+          <div class="mega-col">
+            <h6>Company</h6><a href="about.html">About us</a><a href="about-2.html">About us 2</a><a href="team.html">Team</a><a href="team-member.html">Team member</a><a href="careers.html">Careers</a><a href="job-details.html">Job details</a><a href="testimonials.html">Testimonials</a></div>
+          <div class="mega-col">
+            <h6>Work</h6><a href="work.html">Work grid</a><a href="work-2.html">Work masonry</a><a href="case-study.html">Case study</a><a href="case-study-2.html">Case study 2</a></div>
+          <div class="mega-col">
+            <h6>Pricing</h6><a href="pricing.html">Pricing plans</a><a href="pricing-2.html">Package builder</a></div>
+          <div class="mega-col">
+            <h6>Blog</h6><a href="blog.html">Blog list</a><a href="blog-grid.html">Blog grid</a><a href="blog-masonry.html">Blog masonry</a><a href="blog-single.html">Blog post</a></div>
+          <div class="mega-col">
+            <h6>Contact</h6><a href="contact.html">Contact</a><a href="contact-2.html">Contact 2</a><a href="appointment.html">Book a call</a></div>
+          <div class="mega-col">
+            <h6>Tools</h6><a href="free-audit.html">Free audit</a><a href="roi-calculator.html">ROI calculator</a><a href="seo-checker.html">SEO checker</a></div>
+          <div class="mega-col">
+            <h6>Resources</h6><a href="webinars.html">Webinars</a><a href="webinar-details.html">Webinar details</a><a href="resources.html">Guides &amp; templates</a><a href="industries.html">Industries</a><a href="faq.html">FAQ</a></div>
+          <div class="mega-col">
+            <h6>Shop</h6><a href="shop.html">Shop grid</a><a href="shop-list.html">Shop list</a><a href="product.html">Product</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="wishlist.html">Wishlist</a></div>
+          <div class="mega-col">
+            <h6>Account</h6><a href="login.html">Log in</a><a href="register.html">Register</a><a href="reset-password.html">Reset password</a><a href="client-dashboard.html">Client dashboard</a><a href="report.html">Campaign report</a><a href="proposal.html">Proposal</a><a href="invoice.html">Invoice</a></div>
+          <div class="mega-col">
+            <h6>Landing pages</h6><a href="lp-ppc.html">PPC lead gen</a><a href="lp-ebook.html">E-book download</a><a href="lp-webinar.html">Webinar sign-up</a><a href="lp-offer.html">Limited offer</a><a href="lp-app.html">Product demo</a></div>
+          <div class="mega-col">
+            <h6>Utility</h6><a href="search.html">Search results</a><a href="thank-you.html">Thank you</a><a class="active" aria-current="page" href="elements.html">UI elements</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="404.html">404 page</a><a href="coming-soon.html">Coming soon</a><a href="maintenance.html">Maintenance</a></div>
+        </div>
+      </div>
+      <a class="nav-link" href="work.html">Work</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-icon theme-toggle" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search"><i class="bi bi-search" aria-hidden="true"></i></button>
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      
+      <a class="btn btn-ink d-none d-sm-inline-flex" href="contact.html">Book a call <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu"><i class="bi bi-list fs-4" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</header>
+
+
+<!-- Mobile menu -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNav" role="dialog" aria-labelledby="mobileNavLabel">
+  <div class="offcanvas-header">
+    <span class="brand" id="mobileNavLabel"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</span>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column">
+    <nav class="nav flex-column mobile-nav" aria-label="Mobile">
+      <details>
+        <summary class="nav-link">Home</summary>
+        <div class="sub">
+          <a href="index.html">Home 1 · Full photo cover</a>
+          <a href="index-2.html">Home 2 · Arch photo</a>
+          <a href="index-3.html">Home 3 · Big type</a>
+          <a href="index-4.html">Home 4 · Bento grid</a>
+          <a href="index-5.html">Home 5 · Video showreel</a>
+          <a href="index-6.html">Home 6 · Dark neon</a>
+          <a href="index-7.html">Home 7 · SEO agency</a>
+          <a href="index-8.html">Home 8 · Freelancer</a>
+          <a href="index-9.html">Home 9 · Hero slider</a>
+          <a href="index-10.html">Home 10 · Social &amp; creators</a>
+          <a href="index-11.html">Home 11 · SaaS growth</a>
+          <a href="index-12.html">Home 12 · PPC agency</a>
+          <a href="index-13.html">Home 13 · Local business</a>
+          <a href="index-14.html">Home 14 · AI marketing</a>
+          <a href="index-15.html">Home 15 · Branding studio</a>
+          <a href="index-16.html">Home 16 · Web agency</a>
+          <a href="index-17.html">Home 17 · E-commerce growth</a>
+          <a href="index-18.html">Home 18 · B2B lead gen</a>
+          <a href="index-19.html">Home 19 · Video studio</a>
+          <a href="index-20.html">Home 20 · PR agency</a>
+          <a href="index-21.html">Home 21 · Real estate</a>
+          <a href="index-22.html">Home 22 · Healthcare</a>
+          <a href="index-23.html">Home 23 · Education</a>
+          <a href="index-24.html">Home 24 · Events</a>
+          <a href="onepage.html">One-page 1 · Photo cover</a>
+          <a href="onepage-2.html">One-page 2 · Arch photo</a>
+          <a href="onepage-3.html">One-page 3 · Big type</a>
+          <a href="onepage-4.html">One-page 4 · Bento grid</a>
+          <a href="onepage-5.html">One-page 5 · Video hero</a>
+          <a href="https://netmakers.pl/amplio-wm/elements.html" data-dir-switch>LTR version</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Services</summary>
+        <div class="sub">
+          <a href="service-details.html">SEO &amp; content</a>
+          <a href="service-details-2.html">Paid media</a>
+          <a href="services.html">Social media</a>
+          <a href="services.html">Brand &amp; creative</a>
+          <a href="services.html">Email &amp; CRM</a>
+          <a href="services.html">Analytics &amp; CRO</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Company</summary>
+        <div class="sub">
+          <a href="about.html">About us</a>
+          <a href="about-2.html">About us 2</a>
+          <a href="team.html">Team</a>
+          <a href="team-member.html">Team member</a>
+          <a href="careers.html">Careers</a>
+          <a href="job-details.html">Job details</a>
+          <a href="testimonials.html">Testimonials</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Work</summary>
+        <div class="sub">
+          <a href="work.html">Work grid</a>
+          <a href="work-2.html">Work masonry</a>
+          <a href="case-study.html">Case study</a>
+          <a href="case-study-2.html">Case study 2</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Pricing</summary>
+        <div class="sub">
+          <a href="pricing.html">Pricing plans</a>
+          <a href="pricing-2.html">Package builder</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Blog</summary>
+        <div class="sub">
+          <a href="blog.html">Blog list</a>
+          <a href="blog-grid.html">Blog grid</a>
+          <a href="blog-masonry.html">Blog masonry</a>
+          <a href="blog-single.html">Blog post</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Contact</summary>
+        <div class="sub">
+          <a href="contact.html">Contact</a>
+          <a href="contact-2.html">Contact 2</a>
+          <a href="appointment.html">Book a call</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Tools</summary>
+        <div class="sub">
+          <a href="free-audit.html">Free audit</a>
+          <a href="roi-calculator.html">ROI calculator</a>
+          <a href="seo-checker.html">SEO checker</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Resources</summary>
+        <div class="sub">
+          <a href="webinars.html">Webinars</a>
+          <a href="webinar-details.html">Webinar details</a>
+          <a href="resources.html">Guides &amp; templates</a>
+          <a href="industries.html">Industries</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Shop</summary>
+        <div class="sub">
+          <a href="shop.html">Shop grid</a>
+          <a href="shop-list.html">Shop list</a>
+          <a href="product.html">Product</a>
+          <a href="cart.html">Cart</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="wishlist.html">Wishlist</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Account</summary>
+        <div class="sub">
+          <a href="login.html">Log in</a>
+          <a href="register.html">Register</a>
+          <a href="reset-password.html">Reset password</a>
+          <a href="client-dashboard.html">Client dashboard</a>
+          <a href="report.html">Campaign report</a>
+          <a href="proposal.html">Proposal</a>
+          <a href="invoice.html">Invoice</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Landing pages</summary>
+        <div class="sub">
+          <a href="lp-ppc.html">PPC lead gen</a>
+          <a href="lp-ebook.html">E-book download</a>
+          <a href="lp-webinar.html">Webinar sign-up</a>
+          <a href="lp-offer.html">Limited offer</a>
+          <a href="lp-app.html">Product demo</a>
+        </div>
+      </details>
+      <details>
+        <summary class="nav-link">Utility</summary>
+        <div class="sub">
+          <a href="search.html">Search results</a>
+          <a href="thank-you.html">Thank you</a>
+          <a href="elements.html">UI elements</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms</a>
+          <a href="404.html">404 page</a>
+          <a href="coming-soon.html">Coming soon</a>
+          <a href="maintenance.html">Maintenance</a>
+        </div>
+      </details>
+    </nav>
+    <a class="btn btn-brand mt-4 justify-content-center" href="contact.html">Book a free strategy call</a>
+    <p class="mt-auto mb-0 pt-4 text-muted-2 small">hello@amplio.example · +1 (415) 000 0000</p>
+  </div>
+</div>
+
+<main id="main">
+<!-- ============ PAGE HEADER ============ -->
+<section class="page-hero">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container position-relative">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">Home</a></li><li aria-current="page">UI elements</li></ol></nav>
+    <div class="row g-4 align-items-end">
+      <div class="col-lg-7">
+        <span class="eyebrow">Style guide</span>
+        <h1>Every component, <em class="serif">one page</em>.</h1>
+      </div>
+      <div class="col-lg-5">
+        <p class="lead mb-4">This is the reference sheet for Amplio: 25 groups of ready-made parts with the exact class names you copy into your own pages. Everything on this page follows the colour skins and dark mode.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-brand" href="#colours">Start with colours <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+          <a class="btn btn-line" href="#forms">Jump to forms</a>
+        </div>
+      </div>
+    </div>
+    <figure class="page-photo ph m-0">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" srcset="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=640&amp;q=80 640w, https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1024&amp;q=80 1024w, https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w, https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1600&amp;q=80 1600w" sizes="100vw" alt="Designer's desk in the Amplio studio with sketches and a laptop" width="1600" height="610" fetchpriority="high">
+      <span class="ph-badge pill"><span class="dot"></span>Bootstrap 5.3.8 · no build step · vanilla JS</span>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ UI KIT ============ -->
+<section class="section pt-4">
+  <div class="container">
+    <div class="el-layout">
+
+      <!-- side navigation (horizontal chips on phones) -->
+      <nav class="card-soft el-nav" data-el-nav aria-label="Components">
+        <h2>Components</h2>
+        <a class="is-current" href="#colours" aria-current="true">Colours <i class="bi bi-palette" aria-hidden="true"></i></a>
+        <a href="#typography">Typography <i class="bi bi-type" aria-hidden="true"></i></a>
+        <a href="#buttons">Buttons <i class="bi bi-hand-index-thumb" aria-hidden="true"></i></a>
+        <a href="#badges">Badges &amp; tags <i class="bi bi-tag" aria-hidden="true"></i></a>
+        <a href="#cards">Cards <i class="bi bi-window-stack" aria-hidden="true"></i></a>
+        <a href="#stats">Stats &amp; counters <i class="bi bi-graph-up" aria-hidden="true"></i></a>
+        <a href="#pricing">Pricing card <i class="bi bi-cash-coin" aria-hidden="true"></i></a>
+        <a href="#testimonial">Testimonial <i class="bi bi-chat-quote" aria-hidden="true"></i></a>
+        <a href="#team">Team card <i class="bi bi-people" aria-hidden="true"></i></a>
+        <a href="#forms">Forms <i class="bi bi-input-cursor-text" aria-hidden="true"></i></a>
+        <a href="#tabs">Tabs <i class="bi bi-segmented-nav" aria-hidden="true"></i></a>
+        <a href="#accordion">Accordion <i class="bi bi-chevron-expand" aria-hidden="true"></i></a>
+        <a href="#alerts">Alerts <i class="bi bi-exclamation-circle" aria-hidden="true"></i></a>
+        <a href="#progress">Progress bars <i class="bi bi-bar-chart-steps" aria-hidden="true"></i></a>
+        <a href="#tables">Tables <i class="bi bi-table" aria-hidden="true"></i></a>
+        <a href="#timeline">Timeline <i class="bi bi-clock-history" aria-hidden="true"></i></a>
+        <a href="#pagination">Pagination <i class="bi bi-three-dots" aria-hidden="true"></i></a>
+        <a href="#breadcrumbs">Breadcrumbs <i class="bi bi-signpost" aria-hidden="true"></i></a>
+        <a href="#modals">Modals <i class="bi bi-window" aria-hidden="true"></i></a>
+        <a href="#calendly">Booking calendar <i class="bi bi-calendar-check" aria-hidden="true"></i></a>
+        <a href="#tooltips">Tooltips <i class="bi bi-chat-left-text" aria-hidden="true"></i></a>
+        <a href="#toasts">Toasts <i class="bi bi-bell" aria-hidden="true"></i></a>
+        <a href="#avatars">Avatars <i class="bi bi-person-circle" aria-hidden="true"></i></a>
+        <a href="#ratings">Ratings <i class="bi bi-star" aria-hidden="true"></i></a>
+        <a href="#dividers">Dividers &amp; band <i class="bi bi-distribute-vertical" aria-hidden="true"></i></a>
+        <a href="#motion">Motion effects <i class="bi bi-magic" aria-hidden="true"></i></a>
+        <a href="#frames">Photo frames <i class="bi bi-image" aria-hidden="true"></i></a>
+      </nav>
+
+      <div>
+
+        <!-- COLOURS -->
+        <article class="el-sec" id="colours">
+          <header class="el-sec-head">
+            <h2>Colours</h2>
+            <div class="el-code"><code tabindex="0">--brand, --brand-2, --coral, --ink, --paper, --surface, --surface-2</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Every colour in the template comes from a CSS variable in section 2 of <code>style.css</code>. Change the variable once and buttons, charts, badges and hover states follow. The hex values below are read live from the page, so they change with the skin and with dark mode.</p>
+          <div class="el-demo is-paper">
+            <div class="el-swatches">
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--brand)"></div>
+                <div class="el-sw-body"><code>--brand</code><small>Main accent, text on it is <code>--ink</code></small><small class="el-hex" data-el-token="--brand">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--brand-2)"></div>
+                <div class="el-sw-body"><code>--brand-2</code><small>Second accent, text on it is white</small><small class="el-hex" data-el-token="--brand-2">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--coral)"></div>
+                <div class="el-sw-body"><code>--coral</code><small>Third accent, icons and sparkles</small><small class="el-hex" data-el-token="--coral">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--ink)"></div>
+                <div class="el-sw-body"><code>--ink</code><small>Headlines and dark sections</small><small class="el-hex" data-el-token="--ink">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--paper)"></div>
+                <div class="el-sw-body"><code>--paper</code><small>Page background</small><small class="el-hex" data-el-token="--paper">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--surface)"></div>
+                <div class="el-sw-body"><code>--surface</code><small>Cards and inputs</small><small class="el-hex" data-el-token="--surface">#000000</small></div>
+              </div>
+              <div class="el-sw">
+                <div class="el-sw-chip" style="--c:var(--surface-2)"></div>
+                <div class="el-sw-body"><code>--surface-2</code><small>Alternating sections, tags</small><small class="el-hex" data-el-token="--surface-2">#000000</small></div>
+              </div>
+            </div>
+            <span class="el-sub mt-4">Six ready-made skins</span>
+            <div class="el-skins">
+              <figure><span class="skin" style="--a:#c6f24e;--b:#6d4aff" aria-hidden="true"></span><figcaption>Lime</figcaption></figure>
+              <figure><span class="skin" style="--a:#ffc26b;--b:#e2483d" aria-hidden="true"></span><figcaption>Sunset</figcaption></figure>
+              <figure><span class="skin" style="--a:#7ef0c4;--b:#1f5eff" aria-hidden="true"></span><figcaption>Mint</figcaption></figure>
+              <figure><span class="skin" style="--a:#9fd8ff;--b:#e8366d" aria-hidden="true"></span><figcaption>Sky</figcaption></figure>
+              <figure><span class="skin" style="--a:#f5e35a;--b:#2c3e9f" aria-hidden="true"></span><figcaption>Lemon</figcaption></figure>
+              <figure><span class="skin" style="--a:#ffb3d9;--b:#0d7a5f" aria-hidden="true"></span><figcaption>Blossom</figcaption></figure>
+            </div>
+            <p class="el-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Six skins ship with the template (<code>[data-skin="lime|sunset|mint|sky|lemon|blossom"]</code>, section 23 of <code>style.css</code>). Try them in the palette panel on the right edge of the screen, or set one for good with <code>&lt;html data-skin="mint"&gt;</code>. Adding a seventh takes two lines.</p>
+          </div>
+        </article>
+
+        <!-- TYPOGRAPHY -->
+        <article class="el-sec" id="typography">
+          <header class="el-sec-head">
+            <h2>Typography</h2>
+            <div class="el-code"><code tabindex="0">h1–h6, .lead, em.serif, .eyebrow, .mark-brand, .link-arrow, .prose</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <span class="el-sub">Headings (Inter Display)</span>
+            <p class="h1 mb-3">Heading one</p>
+            <h2 class="mb-3">Heading two</h2>
+            <h3 class="mb-3">Heading three</h3>
+            <h4 class="mb-3">Heading four</h4>
+            <h5 class="mb-3">Heading five</h5>
+            <h6 class="mb-0">Heading six</h6>
+
+            <span class="el-sub">Accents</span>
+            <h3 class="mb-3">A headline with an <em class="serif">italic accent</em></h3>
+            <h3 class="mb-3">And one with a <span class="mark-brand">highlighted phrase</span></h3>
+            <span class="eyebrow">Eyebrow label</span>
+            <p class="lead mb-3">A lead paragraph introduces the section. It uses <code>.lead</code> and the muted text colour, so it never fights with the headline above it.</p>
+            <p class="mb-3">Body copy sits at 17px with a 1.6 line height. Inline links like <a href="about.html">this one</a> keep the text colour and underline on hover, and small notes use <span class="text-muted-2">.text-muted-2</span>.</p>
+            <span class="d-inline-flex align-items-center gap-3 bg-ink rounded-pill py-2 px-3"><a class="link-arrow text-decoration-none" href="services.html">Arrow link <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><small class="text-muted-2">on a dark card</small></span>
+
+            <span class="el-sub">Lists</span>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <p class="fw-semibold mb-2"><code>.check-list</code></p>
+                <ul class="check-list">
+                  <li>Technical audit and fixes</li>
+                  <li>Keyword and topic research</li>
+                  <li>Monthly reporting call</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <p class="fw-semibold mb-2"><code>.meta-list</code></p>
+                <ul class="meta-list">
+                  <li><span>Client</span><span>Bloomly</span></li>
+                  <li><span>Industry</span><span>E-commerce</span></li>
+                  <li><span>Timeline</span><span>9 months</span></li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <p class="fw-semibold mb-2">Unordered list</p>
+                <ul class="mb-0"><li>Search and Shopping</li><li>Paid social</li><li>Email and CRM</li></ul>
+              </div>
+              <div class="col-md-6">
+                <p class="fw-semibold mb-2">Ordered list</p>
+                <ol class="mb-0"><li>Audit and tracking</li><li>Quick wins</li><li>Scale what works</li></ol>
+              </div>
+            </div>
+
+            <span class="el-sub">Blockquote (inside <code>.prose</code>)</span>
+            <div class="prose">
+              <blockquote>Marketing works when it is boring and consistent. Amplio made us boring and consistent, and our revenue doubled.<cite>Maya Reyes, Founder at Bloomly</cite></blockquote>
+            </div>
+          </div>
+        </article>
+
+        <!-- BUTTONS -->
+        <article class="el-sec" id="buttons">
+          <header class="el-sec-head">
+            <h2>Buttons</h2>
+            <div class="el-code"><code tabindex="0">.btn .btn-brand | .btn-ink | .btn-line | .btn-icon | .btn-sm</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <span class="el-sub">Styles</span>
+            <div class="el-row">
+              <button class="btn btn-brand" type="button">Brand button</button>
+              <button class="btn btn-ink" type="button">Ink button</button>
+              <button class="btn btn-line" type="button">Outline button</button>
+              <a class="link-arrow text-decoration-none" href="contact.html">Text link <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+
+            <span class="el-sub">Sizes</span>
+            <div class="el-row">
+              <button class="btn btn-brand btn-sm" type="button">Small</button>
+              <button class="btn btn-brand" type="button">Default</button>
+              <button class="btn btn-brand btn-lg" type="button">Large</button>
+            </div>
+
+            <span class="el-sub">With icons</span>
+            <div class="el-row">
+              <button class="btn btn-brand" type="button">Book a call <i class="bi bi-arrow-up-right" aria-hidden="true"></i></button>
+              <button class="btn btn-ink" type="button"><i class="bi bi-play-circle" aria-hidden="true"></i> Watch the showreel</button>
+              <button class="btn btn-line" type="button"><i class="bi bi-download" aria-hidden="true"></i> Download PDF</button>
+            </div>
+
+            <span class="el-sub">Icon only (<code>.btn-icon</code>)</span>
+            <div class="el-row">
+              <button class="btn btn-brand btn-icon" type="button" aria-label="Next"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+              <button class="btn btn-ink btn-icon" type="button" aria-label="Search"><i class="bi bi-search" aria-hidden="true"></i></button>
+              <button class="btn btn-line btn-icon" type="button" aria-label="Share"><i class="bi bi-share" aria-hidden="true"></i></button>
+            </div>
+
+            <span class="el-sub">Full width and disabled</span>
+            <div class="row g-3 align-items-center">
+              <div class="col-sm-6"><button class="btn btn-brand w-100 justify-content-center" type="button">Send the brief <i class="bi bi-send" aria-hidden="true"></i></button></div>
+              <div class="col-sm-6">
+                <div class="el-row">
+                  <button class="btn btn-brand" type="button" disabled>Disabled</button>
+                  <button class="btn btn-line" type="button" disabled>Disabled</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- BADGES -->
+        <article class="el-sec" id="badges">
+          <header class="el-sec-head">
+            <h2>Badges, tags and pills</h2>
+            <div class="el-code"><code tabindex="0">.tag · .pill · .pill .dot · .badge-pop · .result · .case-metric</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <span class="el-sub">Tags (<code>.tag</code>)</span>
+            <div class="el-row">
+              <span class="tag">E-commerce</span><span class="tag">SEO</span><span class="tag">Paid social</span><span class="tag">B2B SaaS</span>
+              <a class="tag text-decoration-none" href="blog.html">Linked tag</a>
+            </div>
+
+            <span class="el-sub">Pills (<code>.pill</code>, with an optional <code>.dot</code>)</span>
+            <div class="el-row">
+              <span class="pill"><span class="dot"></span>Taking on 3 clients in Q4</span>
+              <span class="pill"><i class="bi bi-geo-alt" aria-hidden="true"></i> Berlin &amp; Lisbon</span>
+              <span class="pill"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4.9 on Clutch</span>
+            </div>
+
+            <span class="el-sub">Accent badges</span>
+            <div class="el-row">
+              <span class="badge-pop">Most popular</span>
+              <span class="tag" style="background:var(--brand);color:var(--ink)">Free</span>
+              <span class="result"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>+184% online sales</span>
+              <span class="case-metric position-static"><b>-47%</b> cost per lead</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARDS -->
+        <article class="el-sec" id="cards">
+          <header class="el-sec-head">
+            <h2>Cards</h2>
+            <div class="el-code"><code tabindex="0">.card-soft · .icon-card · .svc-card · .case · .post · .side-card · .contact-tile</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead"><code>.card-soft</code> is the base: surface background, 1px border, large radius. Every other card adds its own padding and media on top of it.</p>
+          <div class="el-demo is-plain">
+            <span class="el-sub">Icon card</span>
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-4">
+                <div class="icon-card card-soft">
+                  <div class="ic"><i class="bi bi-search" aria-hidden="true"></i></div>
+                  <h3>SEO &amp; content</h3>
+                  <p class="text-muted-2">Technical audits, topic clusters and link earning that compound month after month.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="icon-card card-soft">
+                  <div class="ic"><i class="bi bi-bullseye" aria-hidden="true"></i></div>
+                  <h3>Paid media</h3>
+                  <p class="text-muted-2">Google, Meta, TikTok and LinkedIn campaigns built around margin, not vanity metrics.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="step card-soft">
+                  <div class="no">01</div>
+                  <h3>Audit</h3>
+                  <p class="text-muted-2 mb-1">We open your accounts, your analytics and your margins.</p><span class="dur">Week 1–2</span></div>
+              </div>
+            </div>
+
+            <span class="el-sub">Service card with photo (<code>.svc-card</code>)</span>
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-4"><a class="svc-card card-soft" href="service-details.html"><div class="svc-img ph"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Organic traffic dashboard on a laptop" width="700" height="440" loading="lazy"></div>
+                <div class="svc-body"><span class="svc-ico"><i class="bi bi-search" aria-hidden="true"></i></span><h3>SEO &amp; content</h3>
+                  <p class="text-muted-2">Rank for the searches that actually buy, then keep the position.</p><span class="link-arrow">Learn more <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></div></a></div>
+              <div class="col-md-6 col-xl-4"><a class="svc-card card-soft" href="service-details-2.html"><div class="svc-img ph"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Campaign performance charts on a screen" width="700" height="440" loading="lazy"></div>
+                <div class="svc-body"><span class="svc-ico"><i class="bi bi-bullseye" aria-hidden="true"></i></span><h3>Paid media</h3>
+                  <p class="text-muted-2">Budgets planned by what each channel does best, not by habit.</p><span class="link-arrow">Learn more <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></div></a></div>
+              <div class="col-md-6 col-xl-4"><a class="svc-card card-soft" href="services.html"><div class="svc-img ph"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Creator filming a short video for social media" width="700" height="440" loading="lazy"></div>
+                <div class="svc-body"><span class="svc-ico"><i class="bi bi-chat-heart" aria-hidden="true"></i></span><h3>Social media</h3>
+                  <p class="text-muted-2">Always-on content, community management and creators who fit.</p><span class="link-arrow">Learn more <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span></div></a></div>
+            </div>
+
+            <span class="el-sub">Case study card (<code>.case</code>) and blog card (<code>.post</code>)</span>
+            <div class="row g-4">
+              <div class="col-md-6">
+                <a class="case" href="case-study.html">
+                  <div class="case-media ph"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Workshop with the Bloomly founders" width="800" height="600" loading="lazy">
+                    <span class="case-metric"><b>+184%</b> online sales</span>
+                    <span class="case-go" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+                  </div>
+                  <div class="d-flex gap-2 mb-2"><span class="tag">E-commerce</span><span class="tag">Paid social</span></div>
+                  <h3>Bloomly: from local florist to a national D2C brand</h3>
+                </a>
+              </div>
+              <div class="col-md-6">
+                <a class="post" href="blog-single.html">
+                  <div class="post-thumb ph"><img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Letter tiles spelling digital marketing" width="800" height="500" loading="lazy"><span class="tag post-cat">SEO</span></div>
+                  <div class="meta"><span>Oct 2, 2026 · 6 min read</span></div>
+                  <h3>How AI search changes keyword research in 2026</h3>
+                </a>
+              </div>
+            </div>
+
+            <span class="el-sub">Sidebar cards (<code>.side-card</code>, <code>.side-card.is-ink</code>) and contact tile</span>
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-4">
+                <div class="card-soft side-card is-ink"><span class="tag mb-3" style="background:var(--brand);color:var(--ink)">Free</span><h3>Get a free SEO audit</h3>
+                  <p class="text-muted-2">We check 120 ranking factors and send a prioritised fix list within 48 hours.</p><a class="btn btn-brand w-100 justify-content-center" href="contact.html">Request my audit <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="card-soft side-card">
+                  <h3 class="h5 mb-3">Download the guide</h3><a class="d-flex align-items-center gap-3 text-decoration-none" href="resources.html"><span class="mega-ico"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i></span><span><strong class="d-block">SEO checklist 2026</strong><small class="text-muted-2">PDF · 2.4 MB</small></span></a><hr class="my-4">
+                  <h3 class="h5 mb-3">On this page</h3>
+                  <ul class="meta-list">
+                    <li><span>Sections</span><span>25</span></li>
+                    <li><span>Last update</span><span>Oct 2026</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <a class="card-soft contact-tile h-auto mb-3" href="mailto:hello@amplio.agency"><span class="ic"><i class="bi bi-envelope" aria-hidden="true"></i></span><span><strong>hello@amplio.agency</strong><span>Answered within one business day</span></span></a>
+                <a class="card-soft contact-tile h-auto" href="tel:+493012345678"><span class="ic"><i class="bi bi-telephone" aria-hidden="true"></i></span><span><strong>+49 30 1234 5678</strong><span>Mon to Fri, 9:00 to 18:00 CET</span></span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- STATS -->
+        <article class="el-sec" id="stats">
+          <header class="el-sec-head">
+            <h2>Stats and counters</h2>
+            <div class="el-code"><code tabindex="0">.stat .n · [data-count] · .result-tiles · .big-number</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Add <code>data-count="48"</code> to the number and wrap the block in <code>.reveal</code>: the figure counts up once it scrolls into view, and stays put for visitors who prefer reduced motion.</p>
+          <div class="el-demo">
+            <div class="row g-4 reveal">
+              <div class="col-6 col-lg-3">
+                <div class="stat">
+                  <div class="n">$<span data-count="48">48</span><sup>M</sup></div>
+                  <p class="text-muted-2 mb-0 mt-2">revenue generated for clients</p>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="stat">
+                  <div class="n"><span data-count="120">120</span><sup>+</sup></div>
+                  <p class="text-muted-2 mb-0 mt-2">brands since 2014</p>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="stat">
+                  <div class="n"><span data-count="4.9" data-decimals="1">4.9</span></div>
+                  <p class="text-muted-2 mb-0 mt-2">average client rating</p>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div class="stat">
+                  <div class="n"><span data-count="96">96</span><sup>%</sup></div>
+                  <p class="text-muted-2 mb-0 mt-2">client retention rate</p>
+                </div>
+              </div>
+            </div>
+
+            <span class="el-sub">Result tiles (<code>.result-tiles</code>)</span>
+            <div class="result-tiles">
+              <div><div class="n">+212%</div><small>organic traffic</small></div>
+              <div><div class="n">6.8x</div><small>return on ad spend</small></div>
+              <div><div class="n">-47%</div><small>cost per lead</small></div>
+            </div>
+
+            <span class="el-sub">Big number (<code>.big-number</code>)</span>
+            <div class="d-flex flex-wrap align-items-end gap-4">
+              <span class="big-number">12</span>
+              <p class="text-muted-2 mb-2" style="max-width:22rem">Years of running campaigns for brands that measure profit, not impressions.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRICING -->
+        <article class="el-sec" id="pricing">
+          <header class="el-sec-head">
+            <h2>Pricing card</h2>
+            <div class="el-code"><code tabindex="0">.plan.card-soft · .plan.featured · .billing-switch · [data-monthly]</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">The monthly / yearly switch is handled by <code>main.js</code>: give each price a <code>data-monthly</code> and a <code>data-yearly</code> value and it swaps them on click.</p>
+          <div class="el-demo is-plain">
+            <div class="billing-switch mb-4" role="group" aria-label="Billing period">
+              <button type="button" aria-pressed="true" data-billing="monthly">Monthly</button>
+              <button type="button" aria-pressed="false" data-billing="yearly">Yearly <span class="save">-15%</span></button>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-5">
+                <div class="plan card-soft">
+                  <h3>Starter</h3>
+                  <p class="text-muted-2">For young brands testing one channel.</p>
+                  <div class="price mt-2">$<span data-monthly="1,490" data-yearly="1,265">1,490</span> <small>/ month</small></div>
+                  <ul>
+                    <li><i class="bi bi-check-circle-fill"></i>1 channel (SEO or paid)</li>
+                    <li><i class="bi bi-check-circle-fill"></i>Up to $10k monthly ad spend</li>
+                    <li><i class="bi bi-check-circle-fill"></i>Monthly report and call</li>
+                  </ul>
+                  <a class="btn btn-line" href="pricing.html">Start with Starter</a>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-5">
+                <div class="plan card-soft featured">
+                  <div class="d-flex justify-content-between align-items-center"><h3 class="mb-0">Growth</h3><span class="badge-pop">Most popular</span></div>
+                  <p class="text-muted-2 mt-2">For teams ready to scale across channels.</p>
+                  <div class="price mt-2">$<span data-monthly="3,900" data-yearly="3,315">3,900</span> <small>/ month</small></div>
+                  <ul>
+                    <li><i class="bi bi-check-circle-fill"></i>3 channels of your choice</li>
+                    <li><i class="bi bi-check-circle-fill"></i>8 ad creatives every month</li>
+                    <li><i class="bi bi-check-circle-fill"></i>Weekly report and Slack channel</li>
+                  </ul>
+                  <a class="btn btn-brand" href="pricing.html">Choose Growth <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TESTIMONIAL -->
+        <article class="el-sec" id="testimonial">
+          <header class="el-sec-head">
+            <h2>Testimonial card</h2>
+            <div class="el-code"><code tabindex="0">.quote.card-soft · .quote.is-brand · .quote .result · .big-quote</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo is-plain">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <figure class="quote card-soft m-0 h-100"><span class="result"><i class="bi bi-graph-up-arrow"></i>+184% online sales</span><blockquote>“They rebuilt our ads from scratch and within a quarter we had to hire two people just to pack orders. Best decision we made last year.”</blockquote>
+                  <footer><img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>Maya Reyes</strong><br><small class="text-muted-2">Founder, Bloomly</small></div>
+                  </footer>
+                </figure>
+              </div>
+              <div class="col-md-6">
+                <figure class="quote card-soft is-brand m-0 h-100"><span class="result"><i class="bi bi-graph-down-arrow"></i>-47% cost per lead</span><blockquote>“Finally an agency that talks about pipeline and not impressions. The Monday report is the first email I open.”</blockquote>
+                  <footer><img class="avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy"><div><strong>Daniel Tan</strong><br><small class="text-muted-2">VP Marketing, Hexaloop</small></div>
+                  </footer>
+                </figure>
+              </div>
+              <div class="col-12">
+                <div class="card-soft p-4 p-lg-5">
+                  <blockquote class="big-quote"><i class="bi bi-quote" aria-hidden="true"></i>We stopped guessing which channel deserved the next euro. That single change paid for the whole retainer.</blockquote>
+                  <p class="text-muted-2 mb-0 mt-4">Priya Shah · E-commerce Director, Gemstack</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TEAM -->
+        <article class="el-sec" id="team">
+          <header class="el-sec-head">
+            <h2>Team card</h2>
+            <div class="el-code"><code tabindex="0">.member · .member-img · .member-social · .avatar-stack</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Photos are greyscale until you hover, when the colour returns and the social links slide in. On touch screens both are visible from the start.</p>
+          <div class="el-demo is-plain">
+            <div class="row g-4">
+              <div class="col-6 col-lg-3">
+                <figure class="member m-0"><div class="member-img ph"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Portrait of Emma Varga" width="600" height="750" loading="lazy">
+                  <span class="member-social"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Emma on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="Emma on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></span>
+                </div><figcaption><strong>Emma Varga</strong><span>Co-founder, Head of Strategy</span></figcaption></figure>
+              </div>
+              <div class="col-6 col-lg-3">
+                <figure class="member m-0"><div class="member-img ph"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Portrait of Lucas Moreau" width="600" height="750" loading="lazy">
+                  <span class="member-social"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Lucas on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="Lucas on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></span>
+                </div><figcaption><strong>Lucas Moreau</strong><span>Co-founder, Paid Media Lead</span></figcaption></figure>
+              </div>
+              <div class="col-6 col-lg-3">
+                <figure class="member m-0"><div class="member-img ph"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Portrait of Aisha Bello" width="600" height="750" loading="lazy">
+                  <span class="member-social"><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="Aisha on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a><a href="https://dribbble.com/" target="_blank" rel="noopener" aria-label="Aisha on Dribbble"><i class="bi bi-dribbble" aria-hidden="true"></i></a></span>
+                </div><figcaption><strong>Aisha Bello</strong><span>Creative Director</span></figcaption></figure>
+              </div>
+              <div class="col-12 col-lg-3">
+                <div class="card-soft side-card h-100 d-flex flex-column justify-content-center">
+                  <span class="el-sub mb-2">Avatar stack</span>
+                  <div class="avatar-stack mb-3">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                    <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                    <span class="avatar av-4">+39</span>
+                  </div>
+                  <p class="text-muted-2 mb-0">42 specialists, one shared Slack channel per client.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FORMS -->
+        <article class="el-sec" id="forms">
+          <header class="el-sec-head">
+            <h2>Forms</h2>
+            <div class="el-code"><code tabindex="0">form.form-soft · .form-control · .form-select · .form-check · .chip-check · .form-range</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Add <code>.form-soft</code> to the form and every Bootstrap field picks up the template radius, border and focus ring. For a form that really sends, add <code>.js-contact</code> and point the action at <code>assets/php/contact.php</code> as on the contact page.</p>
+          <div class="el-demo">
+            <form class="form-soft" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="elName">Text input</label><input class="form-control" id="elName" placeholder="Maya Reyes"></div>
+                <div class="col-md-6"><label class="form-label" for="elMail">Email input</label><input class="form-control" type="email" id="elMail" placeholder="maya@bloomly.com"><div class="form-text">Helper text uses <code>.form-text</code>.</div>
+                </div>
+                <div class="col-md-6"><label class="form-label" for="elSelect">Select</label><select class="form-select" id="elSelect">
+                    <option value="">Choose a range</option>
+                    <option>Under $5k</option>
+                    <option>$5k to $20k</option>
+                    <option>Over $100k</option>
+                  </select>
+                </div>
+                <div class="col-md-6"><label class="form-label" for="elFile">File input</label><input class="form-control" type="file" id="elFile"></div>
+                <div class="col-12"><label class="form-label" for="elMsg">Textarea</label><textarea class="form-control" id="elMsg" placeholder="Where are you today, and what would success look like in 12 months?"></textarea></div>
+
+                <div class="col-12"><span class="el-sub mb-0">Validation states</span></div>
+                <div class="col-md-6"><label class="form-label" for="elOk">Valid</label><input class="form-control is-valid" id="elOk" value="maya@bloomly.com"><div class="valid-feedback d-block">Looks good.</div>
+                </div>
+                <div class="col-md-6"><label class="form-label" for="elBad">Invalid</label><input class="form-control is-invalid" id="elBad" value="maya@bloomly"><div class="invalid-feedback d-block">Please enter a valid email address.</div>
+                </div>
+
+                <div class="col-12"><span class="el-sub mb-0">Checkbox, radio and switch</span></div>
+                <div class="col-md-4">
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="elChk1" checked><label class="form-check-label" for="elChk1">Send me the monthly report</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="elChk2"><label class="form-check-label" for="elChk2">Add me to the newsletter</label></div>
+                </div>
+                <div class="col-md-4">
+                  <div class="form-check"><input class="form-check-input" type="radio" name="elRadio" id="elRad1" checked><label class="form-check-label" for="elRad1">Monthly billing</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="elRadio" id="elRad2"><label class="form-check-label" for="elRad2">Yearly billing</label></div>
+                </div>
+                <div class="col-md-4">
+                  <div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="elSw1" checked><label class="form-check-label" for="elSw1">Weekly Slack digest</label></div>
+                  <div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="elSw2"><label class="form-check-label" for="elSw2">Share raw data exports</label></div>
+                </div>
+
+                <div class="col-12"><span class="el-sub mb-0">Chip choices (<code>.chip-check</code>)</span></div>
+                <div class="col-12">
+                  <fieldset><legend class="visually-hidden">What do you need help with?</legend>
+                    <div class="chip-check">
+                      <input type="radio" class="btn-check" name="elService" id="elSv1" checked><label class="btn" for="elSv1">SEO &amp; content</label>
+                      <input type="radio" class="btn-check" name="elService" id="elSv2"><label class="btn" for="elSv2">Paid media</label>
+                      <input type="radio" class="btn-check" name="elService" id="elSv3"><label class="btn" for="elSv3">Social media</label>
+                      <input type="radio" class="btn-check" name="elService" id="elSv4"><label class="btn" for="elSv4">Not sure yet</label>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <div class="col-md-6"><label class="form-label" for="elRange">Range</label><input class="form-range" type="range" id="elRange" min="1000" max="50000" step="500" value="12000"></div>
+                <div class="col-md-6 d-flex align-items-end"><button class="btn btn-brand" type="button">Send message <i class="bi bi-send" aria-hidden="true"></i></button></div>
+              </div>
+            </form>
+            <p class="el-note"><i class="bi bi-info-circle" aria-hidden="true"></i> This demo form does not submit anywhere. The honeypot field (<code>.hp-field</code>) and the status line (<code>.form-status</code>) used by the real contact form are described in the documentation.</p>
+          </div>
+        </article>
+
+        <!-- TABS -->
+        <article class="el-sec" id="tabs">
+          <header class="el-sec-head">
+            <h2>Tabs</h2>
+            <div class="el-code"><code tabindex="0">ul.nav.tabs-soft · .tab-content · .tab-pane · .tab-title</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo is-plain">
+            <ul class="nav tabs-soft mb-4" role="tablist">
+              <li class="nav-item" role="presentation"><button class="nav-link active" id="el-t1" data-bs-toggle="tab" data-bs-target="#el-p1" type="button" role="tab" aria-controls="el-p1" aria-selected="true"><i class="bi bi-search me-1" aria-hidden="true"></i> Search &amp; Shopping</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link" id="el-t2" data-bs-toggle="tab" data-bs-target="#el-p2" type="button" role="tab" aria-controls="el-p2" aria-selected="false"><i class="bi bi-chat-heart me-1" aria-hidden="true"></i> Paid social</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link" id="el-t3" data-bs-toggle="tab" data-bs-target="#el-p3" type="button" role="tab" aria-controls="el-p3" aria-selected="false"><i class="bi bi-linkedin me-1" aria-hidden="true"></i> B2B &amp; LinkedIn</button></li>
+            </ul>
+            <div class="tab-content card-soft p-4 p-lg-5">
+              <div class="tab-pane fade show active" id="el-p1" role="tabpanel" aria-labelledby="el-t1" tabindex="0">
+                <div class="row g-4 g-lg-5 align-items-center">
+                  <div class="col-lg-6">
+                    <h3 class="tab-title mb-3">Catch buyers when they are <em class="serif">ready</em>.</h3>
+                    <p class="text-muted-2">Search, Shopping and Performance Max campaigns with clean feeds, tight structure and bidding tied to profit.</p>
+                    <ul class="check-list">
+                      <li>Feed optimisation and product titles</li>
+                      <li>Profit-based bidding and budgets</li>
+                      <li>Brand vs non-brand reporting</li>
+                    </ul>
+                  </div>
+                  <div class="col-lg-6">
+                    <figure class="ph m-0 el-frame"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Team reviewing campaign numbers on a laptop" width="800" height="600" loading="lazy"></figure>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="el-p2" role="tabpanel" aria-labelledby="el-t2" tabindex="0">
+                <div class="row g-4 g-lg-5 align-items-center">
+                  <div class="col-lg-6">
+                    <h3 class="tab-title mb-3">Creative that earns the <em class="serif">second second</em>.</h3>
+                    <p class="text-muted-2">Weekly concept tests on Meta and TikTok, with hooks written for sound-off feeds and a creator network of 300+ people.</p>
+                    <ul class="check-list">
+                      <li>8 new creatives every month</li>
+                      <li>Hook and thumbnail testing</li>
+                      <li>UGC briefs and creator sourcing</li>
+                    </ul>
+                  </div>
+                  <div class="col-lg-6">
+                    <figure class="ph m-0 el-frame"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Creator filming a product video on a phone" width="800" height="600" loading="lazy"></figure>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="el-p3" role="tabpanel" aria-labelledby="el-t3" tabindex="0">
+                <div class="row g-4 g-lg-5 align-items-center">
+                  <div class="col-lg-6">
+                    <h3 class="tab-title mb-3">Pipeline, not <em class="serif">impressions</em>.</h3>
+                    <p class="text-muted-2">LinkedIn and intent-based campaigns tied to your CRM, so sales sees which deals came from which message.</p>
+                    <ul class="check-list">
+                      <li>Account lists and intent signals</li>
+                      <li>CRM and offline conversion tracking</li>
+                      <li>Cost per qualified meeting reporting</li>
+                    </ul>
+                  </div>
+                  <div class="col-lg-6">
+                    <figure class="ph m-0 el-frame"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sales and marketing team in a meeting" width="800" height="600" loading="lazy"></figure>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ACCORDION -->
+        <article class="el-sec" id="accordion">
+          <header class="el-sec-head">
+            <h2>Accordion</h2>
+            <div class="el-code"><code tabindex="0">.faq .accordion · .accordion-item · .accordion-button · .faq-aside</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Wrap a standard Bootstrap accordion in an element with the <code>.faq</code> class to get the borderless FAQ look with the rotating plus icon.</p>
+          <div class="el-demo faq">
+            <div class="accordion" id="elFaq">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#elQ1" aria-expanded="true" aria-controls="elQ1">How soon will we see results?</button></h3>
+                <div id="elQ1" class="accordion-collapse collapse show" data-bs-parent="#elFaq">
+                  <div class="accordion-body">Paid campaigns usually show clear signals within 2 to 4 weeks. SEO builds slower: most clients see meaningful organic growth after 3 to 6 months, and it keeps compounding.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elQ2" aria-expanded="false" aria-controls="elQ2">Do we have to sign a long contract?</button></h3>
+                <div id="elQ2" class="accordion-collapse collapse" data-bs-parent="#elFaq">
+                  <div class="accordion-body">No. All plans are month to month with 30 days notice. We would rather keep you with results than with paperwork.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elQ3" aria-expanded="false" aria-controls="elQ3">Who owns the ad accounts and data?</button></h3>
+                <div id="elQ3" class="accordion-collapse collapse" data-bs-parent="#elFaq">
+                  <div class="accordion-body">You do, always. We work inside your accounts, so every campaign, audience and report stays with you if we part ways.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ALERTS -->
+        <article class="el-sec" id="alerts">
+          <header class="el-sec-head">
+            <h2>Alerts</h2>
+            <div class="el-code"><code tabindex="0">.el-alert.el-alert-info | -success | -warning | -danger</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Four tones for messages inside forms, dashboards and checkout flows. The colour comes from one variable (<code>--c</code>), so a custom tone is a single line of CSS.</p>
+          <div class="el-demo">
+            <div class="el-alert el-alert-info" role="note"><i class="bi bi-info-circle" aria-hidden="true"></i><div><strong>Heads up</strong><p>Ad spend is billed by the platforms directly. Your invoice from us only covers the retainer.</p>
+              </div>
+            </div>
+            <div class="el-alert el-alert-success" role="status"><i class="bi bi-check-circle" aria-hidden="true"></i><div><strong>Brief received</strong><p>Thanks. We read every brief the same day and reply within one business day.</p>
+              </div>
+            </div>
+            <div class="alert el-alert el-alert-warning" role="alert"><i class="bi bi-exclamation-triangle" aria-hidden="true"></i><div><strong>Tracking needs attention</strong><p>Your GA4 property is missing the purchase event, so revenue reporting is incomplete. <a href="contact.html">Ask us to fix it</a>.</p>
+              </div><button class="btn-close" type="button" data-bs-dismiss="alert" aria-label="Dismiss"></button></div>
+            <div class="el-alert el-alert-danger" role="alert"><i class="bi bi-x-circle" aria-hidden="true"></i><div><strong>Payment failed</strong><p>The card on file was declined. Update it to keep this month's campaigns running.</p>
+              </div>
+            </div>
+            <p class="el-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Add Bootstrap's <code>.alert</code> class next to <code>.el-alert</code> plus a <code>.btn-close</code> with <code>data-bs-dismiss="alert"</code> to make one dismissible, as in the warning above.</p>
+          </div>
+        </article>
+
+        <!-- PROGRESS -->
+        <article class="el-sec" id="progress">
+          <header class="el-sec-head">
+            <h2>Progress and skill bars</h2>
+            <div class="el-code"><code tabindex="0">.skill .bar span[style="--w:86%"] · .progress.el-progress</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <div class="row g-4 g-lg-5">
+              <div class="col-lg-6 reveal">
+                <span class="el-sub">Skill bars (animate on scroll)</span>
+                <div class="skill">
+                  <div class="d-flex justify-content-between"><span>Paid search</span><span>94%</span></div>
+                  <div class="bar"><span style="--w:94%"></span></div>
+                </div>
+                <div class="skill">
+                  <div class="d-flex justify-content-between"><span>Technical SEO</span><span>88%</span></div>
+                  <div class="bar"><span style="--w:88%"></span></div>
+                </div>
+                <div class="skill">
+                  <div class="d-flex justify-content-between"><span>Creative production</span><span>76%</span></div>
+                  <div class="bar"><span style="--w:76%"></span></div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <span class="el-sub">Progress bars</span>
+                <div class="el-meter"><span>Monthly budget used</span><span>68%</span></div>
+                <div class="progress el-progress mb-4" role="progressbar" aria-label="Monthly budget used" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width:68%"></div>
+                </div>
+                <div class="el-meter"><span>Content pages delivered</span><span>9 of 12</span></div>
+                <div class="progress el-progress is-brand mb-4" role="progressbar" aria-label="Content pages delivered" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width:75%"></div>
+                </div>
+                <div class="el-meter"><span>Creative tests running</span><span>40%</span></div>
+                <div class="progress el-progress is-coral" role="progressbar" aria-label="Creative tests running" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width:40%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TABLES -->
+        <article class="el-sec" id="tables">
+          <header class="el-sec-head">
+            <h2>Tables</h2>
+            <div class="el-code"><code tabindex="0">.compare-wrap &gt; table.compare · .compare .col-hi · .compare .grp · table.kw-table</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo is-plain">
+            <span class="el-sub">Comparison table (scrolls sideways on phones)</span>
+            <div class="compare-wrap" tabindex="0" role="region" aria-label="Plan comparison table">
+              <table class="compare">
+                <caption class="visually-hidden">Feature comparison of the Starter, Growth and Scale plans</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Features</th>
+                    <th scope="col">Starter<small>$1,490 / month</small></th>
+                    <th scope="col" class="col-hi">Growth<small>$3,900 / month</small></th>
+                    <th scope="col">Scale<small>$7,500 / month</small></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="grp"><td colspan="4">Channels</td></tr>
+                  <tr><td>Channels included</td><td>1</td><td class="col-hi">3</td><td>All</td></tr>
+                  <tr><td>Monthly ad spend managed</td><td>Up to $10k</td><td class="col-hi">Up to $50k</td><td>Unlimited</td></tr>
+                  <tr class="grp"><td colspan="4">Creative</td></tr>
+                  <tr>
+                    <td>New ad creatives per month</td>
+                    <td><i class="bi bi-dash" role="img" aria-label="No"></i></td>
+                    <td class="col-hi">8</td>
+                    <td>Unlimited</td>
+                  </tr>
+                  <tr>
+                    <td>Dedicated creative studio</td>
+                    <td><i class="bi bi-dash" role="img" aria-label="No"></i></td>
+                    <td class="col-hi"><i class="bi bi-dash" role="img" aria-label="No"></i></td>
+                    <td><i class="bi bi-check-circle-fill" role="img" aria-label="Yes"></i></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <span class="el-sub">Data table (<code>.kw-table</code>)</span>
+            <div class="card-soft p-3 p-lg-4">
+              <table class="kw-table">
+                <caption class="visually-hidden">Keyword positions for Nimbus&amp;Co</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Keyword</th>
+                    <th scope="col">Position</th>
+                    <th scope="col">Change</th>
+                    <th scope="col" class="d-none d-sm-table-cell">Monthly searches</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>linen bedding set</td>
+                    <td class="pos">1</td>
+                    <td class="chg"><i class="bi bi-arrow-up" aria-hidden="true"></i> 14</td>
+                    <td class="d-none d-sm-table-cell">22,100</td>
+                  </tr>
+                  <tr>
+                    <td>best duvet for hot sleepers</td>
+                    <td class="pos">2</td>
+                    <td class="chg"><i class="bi bi-arrow-up" aria-hidden="true"></i> 31</td>
+                    <td class="d-none d-sm-table-cell">9,900</td>
+                  </tr>
+                  <tr>
+                    <td>organic cotton towels</td>
+                    <td class="pos">3</td>
+                    <td class="chg"><i class="bi bi-arrow-up" aria-hidden="true"></i> 22</td>
+                    <td class="d-none d-sm-table-cell">6,600</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <!-- TIMELINE -->
+        <article class="el-sec" id="timeline">
+          <header class="el-sec-head">
+            <h2>Timeline</h2>
+            <div class="el-code"><code tabindex="0">.timeline · .tl-item · .tl-year</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-year">2014</div>
+                <div>
+                  <h3>Two founders, one client</h3>
+                  <p class="text-muted-2 mb-0">Emma and Lucas launch Amplio from a co-working desk, running Google Ads for a local bike shop.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-year">2019</div>
+                <div>
+                  <h3>Creative studio opens</h3>
+                  <p class="text-muted-2 mb-0">We bring ad creative in house: designers, editors and a network of 300+ creators.</p>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-year">2026</div>
+                <div>
+                  <h3>$48M generated</h3>
+                  <p class="text-muted-2 mb-0">42 people, 120+ brands and a 96% client retention rate. We are still small on purpose.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PAGINATION -->
+        <article class="el-sec" id="pagination">
+          <header class="el-sec-head">
+            <h2>Pagination</h2>
+            <div class="el-code"><code tabindex="0">ul.pager &gt; li &gt; a | span[aria-current="page"]</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <nav aria-label="Example pages">
+              <ul class="pager mt-0">
+                <li><a href="#pagination" aria-label="Previous page"><i class="bi bi-arrow-left" aria-hidden="true"></i></a></li>
+                <li><a href="#pagination">1</a></li>
+                <li><span aria-current="page">2</span></li>
+                <li><a href="#pagination">3</a></li>
+                <li><a href="#pagination">4</a></li>
+                <li><a href="#pagination" aria-label="Next page"><i class="bi bi-arrow-right" aria-hidden="true"></i></a></li>
+              </ul>
+            </nav>
+          </div>
+        </article>
+
+        <!-- BREADCRUMBS -->
+        <article class="el-sec" id="breadcrumbs">
+          <header class="el-sec-head">
+            <h2>Breadcrumbs</h2>
+            <div class="el-code"><code tabindex="0">nav[aria-label="Breadcrumb"] &gt; ol.crumbs</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <nav aria-label="Breadcrumb example">
+              <ol class="crumbs mb-3">
+                <li><a href="index.html">Home</a></li>
+                <li aria-current="page">UI elements</li>
+              </ol>
+            </nav>
+            <nav aria-label="Breadcrumb example, inner page">
+              <ol class="crumbs">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li aria-current="page">SEO &amp; content</li>
+              </ol>
+            </nav>
+            <p class="el-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Every inner page opens with <code>.page-hero</code>, and the breadcrumb is the first thing inside it.</p>
+          </div>
+        </article>
+
+        <!-- MODALS -->
+        <article class="el-sec" id="modals">
+          <header class="el-sec-head">
+            <h2>Modals</h2>
+            <div class="el-code"><code tabindex="0">[data-video="../file.mp4"] · .modal · .modal-content · data-bs-toggle="modal"</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">The video lightbox ships with the template: put <code>data-video</code> with a file or stream URL on any button, link or photo and <code>main.js</code> plays it in the shared player. Standard Bootstrap modals work as usual.</p>
+          <div class="el-demo">
+            <div class="el-row">
+              <button class="btn btn-brand" type="button" data-video="../../../videos.pexels.com/video-files/5028622/5028622-uhd_2560_1440_25fps.mp4"><i class="bi bi-play-circle" aria-hidden="true"></i> Open the video lightbox</button>
+              <button class="btn btn-ink" type="button" data-bs-toggle="modal" data-bs-target="#elDemoModal">Open a Bootstrap modal</button>
+              <button class="btn btn-line" type="button" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="bi bi-search" aria-hidden="true"></i> Open the search modal</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CALENDLY -->
+        <article class="el-sec" id="calendly">
+          <header class="el-sec-head">
+            <h2>Booking calendar (Calendly)</h2>
+            <div class="el-code"><code tabindex="0">.cal-embed[data-calendly="URL"] · [data-calendly-load] · data-calendly-auto · data-calendly-height</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Put your Calendly link in <code>data-calendly</code>. Nothing loads from Calendly until the visitor clicks the button or has accepted all cookies, so the page stays fast and privacy friendly. The calendar takes the skin colour and follows dark mode.</p>
+          <div class="el-demo">
+            <div class="cal-embed" data-calendly="https://calendly.com/calendlydemo" data-calendly-height="680" data-calendly-title="Book a strategy call">
+              <div class="cal-consent">
+                <span class="cal-icon"><i class="bi bi-calendar-check" aria-hidden="true"></i></span>
+                <h3 class="h5">Pick a time for your strategy call</h3>
+                <p class="mb-3">See the free slots and book a 30-minute call in a few clicks.</p>
+                <button class="btn btn-brand" type="button" data-calendly-load>Show available times <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                <small>The calendar is provided by Calendly, which may set cookies.</small>
+              </div>
+            </div>
+            <p class="el-note"><i class="bi bi-info-circle" aria-hidden="true"></i> The demo shows Calendly's public sample calendar. Replace the link with your own event, for example <code>https://calendly.com/your-name/30min</code>.</p>
+          </div>
+        </article>
+
+        <!-- TOOLTIPS -->
+        <article class="el-sec" id="tooltips">
+          <header class="el-sec-head">
+            <h2>Tooltips and popovers</h2>
+            <div class="el-code"><code tabindex="0">data-bs-toggle="tooltip" · data-bs-toggle="popover" · data-bs-custom-class="el-tip|el-pop"</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Tooltips and popovers are opt-in in Bootstrap, so they are initialised in <code>main.js</code> (UI elements section) only when the page has them, so you can use them anywhere.</p>
+          <div class="el-demo">
+            <span class="el-sub">Tooltips</span>
+            <div class="el-row">
+              <button class="btn btn-line" type="button" data-bs-toggle="tooltip" data-bs-custom-class="el-tip" data-bs-placement="top" data-bs-title="Return on ad spend, after returns">Tooltip on top</button>
+              <button class="btn btn-line" type="button" data-bs-toggle="tooltip" data-bs-custom-class="el-tip" data-bs-placement="right" data-bs-title="Measured in your own GA4 property">Tooltip on the right</button>
+              <button class="btn btn-line" type="button" data-bs-toggle="tooltip" data-bs-custom-class="el-tip" data-bs-placement="bottom" data-bs-title="We never buy links">Tooltip at the bottom</button>
+              <span class="pill">ROAS <button class="btn btn-icon btn-line border-0 p-0 ms-1" type="button" style="width:22px;height:22px" data-bs-toggle="tooltip" data-bs-custom-class="el-tip" data-bs-title="Revenue divided by ad spend" aria-label="What is ROAS?"><i class="bi bi-question-circle" aria-hidden="true"></i></button></span>
+            </div>
+
+            <span class="el-sub">Popovers</span>
+            <div class="el-row">
+              <button class="btn btn-brand" type="button" data-bs-toggle="popover" data-bs-custom-class="el-pop" data-bs-placement="top" data-bs-title="How we report" data-bs-content="A live dashboard, a short written note every Monday and a monthly strategy call.">Popover on top</button>
+              <button class="btn btn-ink" type="button" data-bs-toggle="popover" data-bs-custom-class="el-pop" data-bs-placement="right" data-bs-trigger="focus" data-bs-title="Dismiss on click" data-bs-content="This one uses data-bs-trigger=&quot;focus&quot;, so clicking anywhere closes it.">Dismissible popover</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOASTS -->
+        <article class="el-sec" id="toasts">
+          <header class="el-sec-head">
+            <h2>Toasts</h2>
+            <div class="el-code"><code tabindex="0">.toast.el-toast · .toast-header · .toast-body · .el-toast-live</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-6">
+                <span class="el-sub">Static examples</span>
+                <div class="toast el-toast show mb-3" role="status" aria-live="polite">
+                  <div class="toast-header"><i class="bi bi-bell" aria-hidden="true"></i><strong class="me-auto">Report ready</strong><small class="text-muted-2">2 min ago</small></div>
+                  <div class="toast-body">Your September performance report is in the client dashboard.</div>
+                </div>
+                <div class="toast el-toast show" role="status" aria-live="polite">
+                  <div class="toast-header"><i class="bi bi-cart-check" aria-hidden="true"></i><strong class="me-auto">Added to cart</strong><button class="btn-close" type="button" data-bs-dismiss="toast" aria-label="Close"></button></div>
+                  <div class="toast-body">Paid Social Playbook was added to your cart.</div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <span class="el-sub">Trigger a live one</span>
+                <p class="text-muted-2">Toasts are shown with Bootstrap's Toast API. The button below shows one in the top right corner for four seconds.</p>
+                <button class="btn btn-brand" type="button" data-el-toast="#elLiveToast"><i class="bi bi-bell" aria-hidden="true"></i> Show a toast</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- AVATARS -->
+        <article class="el-sec" id="avatars">
+          <header class="el-sec-head">
+            <h2>Avatars</h2>
+            <div class="el-code"><code tabindex="0">.avatar · .avatar-lg · .avatar-stack · .av-1 … .av-4 · .author-mini</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <span class="el-sub">Photos and initials</span>
+            <div class="el-row">
+              <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="Maya Reyes" width="42" height="42" loading="lazy">
+              <img class="avatar avatar-lg" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="James Okafor" width="64" height="64" loading="lazy">
+              <span class="avatar av-1">EV</span>
+              <span class="avatar av-2">LM</span>
+              <span class="avatar av-3">AB</span>
+              <span class="avatar av-4">+39</span>
+            </div>
+
+            <span class="el-sub">Stack and byline</span>
+            <div class="d-flex flex-wrap align-items-center gap-4">
+              <div class="avatar-stack">
+                <img class="avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                <img class="avatar" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="42" height="42" loading="lazy">
+                <span class="avatar av-4">+6</span>
+              </div>
+              <div class="author-mini"><img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=120&amp;q=80" alt="" width="34" height="34" loading="lazy"><span>Lucas Moreau <span class="text-muted-2">· 6 min read</span></span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- RATINGS -->
+        <article class="el-sec" id="ratings">
+          <header class="el-sec-head">
+            <h2>Ratings</h2>
+            <div class="el-code"><code tabindex="0">.rating .bi-star-fill · .rating-big · .score-card</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-5">
+                <span class="el-sub">Inline</span>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <small class="text-muted-2">4.9 from 128 reviews</small>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <div class="rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+                  <small class="text-muted-2">4.2 on Google</small>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <div class="card-soft score-card">
+                  <div class="rating-big">4.9</div>
+                  <div class="rating my-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <small class="text-muted-2 d-block">Clutch, 52 reviews</small>
+                </div>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <div class="card-soft score-card">
+                  <div class="rating-big">96%</div>
+                  <small class="text-muted-2 d-block mt-2">of clients stay with us past the first year</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DIVIDERS -->
+        <article class="el-sec" id="dividers">
+          <header class="el-sec-head">
+            <h2>Dividers and the marquee band</h2>
+            <div class="el-code"><code tabindex="0">hr · .section-gap · .band-wrap &gt; .band &gt; .band-track · .marquee</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <div class="el-demo">
+            <span class="el-sub">Rules and spacers</span>
+            <p class="text-muted-2 mb-0">A plain <code>&lt;hr&gt;</code> picks up the <code>--line</code> colour.</p>
+            <hr>
+            <p class="text-muted-2 mb-0">Use <code>.section-gap</code> when two sections share a background and need breathing room instead of a line.</p>
+          </div>
+          <div class="el-band-demo mt-4">
+            <div class="band-wrap" aria-hidden="true">
+              <div class="band">
+                <div class="band-track">
+                  <span>SEO</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Paid social</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Branding</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Content</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Email</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Analytics</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>SEO</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Paid social</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Branding</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Content</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Email</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                  <span>Analytics</span>
+                  <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MOTION EFFECTS (main.js, Motion effects section) -->
+        <article class="el-sec" id="motion">
+          <header class="el-sec-head">
+            <h2>Motion effects</h2>
+            <div class="el-code"><code tabindex="0">data-mo-split · data-mo-fill · data-mo-parallax · data-mo-magnetic · data-mo-cursor-page · data-mo-cursor-label · .mo-hscroll</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Scroll and pointer effects you switch on with one attribute. No animation library is loaded, only <code>transform</code> and <code>opacity</code> move, and every effect stays still for visitors who turn on reduced motion in their system settings.</p>
+          <div class="el-demo">
+            <span class="el-sub">Split heading <code>data-mo-split</code></span>
+            <p class="display h2 mb-3" id="moSplitDemo" data-mo-split>Headlines that arrive <em class="serif">word by word</em>, with <span class="mark-brand">markup kept</span>.</p>
+            <button class="btn btn-line btn-sm" type="button" data-mo-replay="#moSplitDemo"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Replay</button>
+            <p class="text-muted-2 small mt-3 mb-0">Works on any heading. Italic accents, highlights, inline photos and line breaks stay intact, and screen readers hear the sentence once. Add <code>data-mo-delay=".2"</code> to start later.</p>
+
+            <span class="el-sub">Scroll text fill <code>data-mo-fill</code></span>
+            <p class="statement mb-2" data-mo-fill>Scroll slowly and watch this sentence light up one word at a time. It is a calm way to make a mission statement <span class="faded">feel read rather than skimmed.</span></p>
+
+            <span class="el-sub">Magnetic buttons <code>data-mo-magnetic</code></span>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-brand" href="#motion" data-mo-magnetic>Hover me <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+              <a class="btn btn-ink" href="#motion" data-mo-magnetic="0.5">Stronger pull</a>
+              <a class="btn btn-line" href="#motion" data-mo-magnetic="0.2">Subtle</a>
+            </div>
+            <p class="text-muted-2 small mt-3 mb-0">Mouse and trackpad only. The optional value sets the strength (default <code>0.35</code>).</p>
+          </div>
+          <div class="row g-4 mt-1">
+            <div class="col-md-6">
+              <span class="el-sub">Parallax <code>data-mo-parallax="0.15"</code></span>
+              <figure class="ph mo-demo-frame m-0"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Agency team presenting a campaign plan around a table" width="900" height="600" loading="lazy" data-mo-parallax="0.2"></figure>
+              <p class="text-muted-2 small mt-2 mb-0">Put it on the image inside a <code>.ph</code> frame. The photo is scaled just enough that no gap shows.</p>
+            </div>
+            <div class="col-md-6">
+              <span class="el-sub">Custom cursor <code>data-mo-cursor-label</code></span>
+              <div class="mo-demo-zone" data-mo-cursor-zone>
+                <a class="mo-demo-tile ph" href="#motion" data-mo-cursor-label="View"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Open-plan studio" width="500" height="375" loading="lazy"></a>
+                <a class="mo-demo-tile" href="#motion" data-mo-cursor-label="Play"><span><i class="bi bi-play-circle d-block fs-3 mb-1" aria-hidden="true"></i>Play</span></a>
+                <a class="mo-demo-tile" href="#motion">Plain link</a>
+                <p class="small">Move a mouse over this panel. Add <code>data-mo-cursor-page</code> to any element of a page to use the cursor everywhere (see Home 3). Hidden on touch screens and for form fields.</p>
+              </div>
+            </div>
+          </div>
+          <div class="el-demo mt-4">
+            <span class="el-sub">Horizontal scroll <code>.mo-hscroll</code></span>
+            <p class="text-muted-2">On Home 3 the "Selected work" row is pinned and slides sideways as you scroll down. Below 992px, with reduced motion, or with <code>.mo-hs-static</code> (this demo) it is a swipe row that snaps card by card and can be dragged with a mouse.</p>
+            <section class="mo-hscroll mo-hs-static" aria-label="Horizontal scroll demo">
+              <div class="mo-hs-pin">
+                <div class="mo-hs-track" data-mo-drag>
+                  <a class="mo-hs-card" href="#motion" data-mo-cursor-label="Drag"><div class="mo-hs-media ph"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Bright office corridor" width="600" height="750" loading="lazy"><span class="mo-hs-metric"><b>01</b><small>Swipe or drag</small></span></div>
+                  <h3>Lunaria launch film</h3></a>
+                  <a class="mo-hs-card" href="#motion"><div class="mo-hs-media ph"><img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Strategist typing on a laptop" width="600" height="750" loading="lazy"><span class="mo-hs-metric"><b>02</b><small>Snaps into place</small></span></div>
+                  <h3>Hexaloop content hub</h3></a>
+                  <a class="mo-hs-card" href="#motion"><div class="mo-hs-media ph"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Team working in an open studio" width="600" height="750" loading="lazy"><span class="mo-hs-metric"><b>03</b><small>No page overflow</small></span></div>
+                  <h3>Gemstack store refresh</h3></a>
+                  <a class="mo-hs-card" href="#motion"><div class="mo-hs-media ph"><img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Hands stacked together after a launch" width="600" height="750" loading="lazy"><span class="mo-hs-metric"><b>04</b><small>Keyboard friendly</small></span></div>
+                  <h3>Voltra street casting</h3></a>
+                </div>
+              </div>
+            </section>
+            <span class="el-sub">Number counters <code>data-count</code></span>
+            <p class="text-muted-2 mb-0">Counters are part of <code>main.js</code>, see Stats and counters above.</p>
+          </div>
+        </article>
+
+        <!-- PHOTO FRAMES -->
+        <article class="el-sec" id="frames">
+          <header class="el-sec-head">
+            <h2>Photo frames</h2>
+            <div class="el-code"><code tabindex="0">.ph · .page-photo · .page-photo.arch · .profile-photo · .ph-badge</code><button class="el-copy" type="button" data-el-copy aria-label="Copy class names"><i class="bi bi-clipboard" aria-hidden="true"></i></button></div>
+          </header>
+          <p class="lead">Every photo sits in a <code>.ph</code> wrapper: it shows a soft gradient while the image loads and crops the photo with <code>object-fit: cover</code>. Combine it with a shape class and, if you like, a floating card.</p>
+          <div class="el-demo is-plain">
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-4">
+                <figure class="ph el-frame m-0"><img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Strategy session in the Amplio studio" width="800" height="600" loading="lazy"></figure>
+                <p class="text-muted-2 mt-2 mb-0"><code>.ph</code> with <code>border-radius: var(--radius)</code></p>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <figure class="ph el-frame-round m-0"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Laptop with an SEO report open on a sofa" width="700" height="700" loading="lazy"></figure>
+                <p class="text-muted-2 mt-2 mb-0">Circle crop, as used in the hero collages</p>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="el-float">
+                  <figure class="ph el-frame m-0"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Team reviewing analytics dashboards together" width="800" height="600" loading="lazy"></figure>
+                  <div class="el-float-card"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i><span><strong class="d-block">+212%</strong>organic traffic</span></div>
+                </div>
+                <p class="text-muted-2 mt-4 mb-0 pt-2">Photo with a floating card on top</p>
+              </div>
+              <div class="col-lg-8">
+                <figure class="page-photo arch ph m-0"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Creators presenting a content plan" width="1200" height="520" loading="lazy"><span class="ph-badge pill"><span class="dot"></span>Arch frame with a badge</span></figure>
+                <p class="text-muted-2 mt-2 mb-0"><code>.page-photo.arch</code> plus <code>.ph-badge.pill</code></p>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <figure class="profile-photo ph m-0"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Portrait of Clara Nunes" width="600" height="750" loading="lazy"><span class="tag">Social Media Lead</span></figure>
+                <p class="text-muted-2 mt-2 mb-0"><code>.profile-photo</code> from the team member page</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Demo modal for the Modals section -->
+<div class="modal fade" id="elDemoModal" tabindex="-1" role="dialog" aria-labelledby="elDemoModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content card-soft border-0 overflow-hidden">
+      <div class="ph" style="aspect-ratio:16/7"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Amplio strategists on a call with a client" width="800" height="350" loading="lazy"></div>
+      <div class="p-4">
+        <div class="d-flex justify-content-between align-items-start gap-3">
+          <h3 class="h4 mb-2" id="elDemoModalTitle">Book a 20 minute call</h3>
+          <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <p class="text-muted-2">No pitch deck. We look at your numbers together and tell you which channel deserves the next euro.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-brand" href="appointment.html">Pick a time <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <button class="btn btn-line" type="button" data-bs-dismiss="modal">Maybe later</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Live toast for the Toasts section -->
+<div class="el-toast-live">
+  <div class="toast el-toast" id="elLiveToast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-header"><i class="bi bi-check2-circle" aria-hidden="true"></i><strong class="me-auto">Saved</strong><button class="btn-close" type="button" data-bs-dismiss="toast" aria-label="Close"></button></div>
+    <div class="toast-body">Your settings were saved. This toast closes itself after four seconds.</div>
+  </div>
+</div>
+
+<!-- ============ CTA ============ -->
+<section class="pb-5" id="contact">
+  <div class="container">
+    <div class="cta reveal">
+      <div class="cta-photo ph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" width="1000" height="900" loading="lazy"></div>
+      <svg class="spark s4" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0c1.5 10 8.5 18.5 20 20-11.5 1.5-18.5 10-20 20-1.5-10-8.5-18.5-20-20C11.5 18.5 18.5 10 20 0z"/></svg>
+      <div class="row g-4 align-items-end position-relative">
+        <div class="col-lg-7">
+          <h2 class="mb-4">Ready to grow <em class="serif">louder</em>?</h2>
+          <p class="fs-5 mb-4" style="max-width:34rem">Get a free 30-minute growth audit. We will show you three things you can fix this month, even if you never hire us.</p>
+          <form class="cta-form" action="#" method="post" novalidate>
+            <label class="visually-hidden" for="ctaEmail">Work email</label>
+            <input type="email" id="ctaEmail" name="email" placeholder="Your work email" autocomplete="email" required>
+            <button class="btn btn-ink" type="submit">Get my audit</button>
+          </form>
+          <p class="small mt-2 mb-0" id="ctaMsg" role="status"></p>
+          <p class="mt-4 mb-0"><span class="fw-semibold">Prefer to talk?</span> <a class="fw-semibold" href="tel:+14150000000">+1 (415) 000 0000</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+
+  <div class="container mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="h4 m-0">Follow us @amplio.studio</h2><a class="small fw-semibold" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+    <div class="insta">
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 1"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 2"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 3"><img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 4"><img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 5"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+      <a class="ph" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram post 6"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=400&amp;q=80" alt="" width="400" height="400" loading="lazy"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <a class="brand mb-3" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+        <p class="text-muted-2 footer-about">A growth marketing agency for brands that want measurable revenue, not just reach.</p>
+        <div class="socials d-flex gap-2">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h2 class="f-head">Services</h2>
+        <ul>
+          <li><a href="service-details.html">SEO &amp; content</a></li>
+          <li><a href="service-details-2.html">Paid media</a></li>
+          <li><a href="services.html">Social media</a></li>
+          <li><a href="services.html">Brand &amp; creative</a></li>
+          <li><a href="services.html">Email &amp; CRM</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h2 class="f-head">Company</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Case studies</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <h2 class="f-head">Growth notes</h2>
+        <p class="text-muted-2 small">One email every two weeks: what worked in our clients' campaigns. No spam.</p>
+        <form class="footer-news" action="https://netmakers.pl/amplio-wm/assets/php/newsletter.php" method="post" novalidate>
+          <input type="hidden" name="source" value="footer">
+          <label class="visually-hidden" for="newsEmail">Email address</label>
+          <input type="email" id="newsEmail" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn-brand btn-icon" type="submit" aria-label="Subscribe"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+        </form>
+        <p class="small mt-2 mb-3 form-msg" role="status"></p>
+        <p class="mb-1 small">548 Market Street, Suite 300, San Francisco, CA 94104</p>
+        <p class="mb-0 small"><a href="mailto:hello@amplio.example">hello@amplio.example</a> · <a href="tel:+14150000000">+1 (415) 000 0000</a></p>
+      </div>
+    </div>
+    <div class="footer-word" aria-hidden="true">amplio</div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="#" data-cookie-open>Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+<!-- Mobile bottom bar (phones and tablets; main.js hides it while you scroll down) -->
+<nav class="mobile-dock" aria-label="Quick links">
+  <a href="index.html"><i class="bi bi-house" aria-hidden="true"></i><span>Home</span></a>
+  <a href="services.html"><i class="bi bi-grid" aria-hidden="true"></i><span>Services</span></a>
+  <a href="work.html"><i class="bi bi-briefcase" aria-hidden="true"></i><span>Work</span></a>
+  <button type="button" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="bi bi-search" aria-hidden="true"></i><span>Search</span></button>
+  <a href="contact.html" class="is-cta"><i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span></a>
+</nav>
+
+<!-- Floating chat button: change the number (international format, digits only) or delete this line -->
+<a class="chat-float" href="https://wa.me/14150000000?text=Hi%20Amplio%2C%20I%27d%20like%20to%20talk%20about%20my%20marketing" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i><span>Chat with us</span></a>
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/elements.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:35 GMT -->
+</html>

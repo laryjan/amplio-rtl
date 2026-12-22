@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Amplio | custom.css: your own styles
+   Every page loads this file after style.css, so a rule here wins over the
+   template's rule with the same selector. Template updates never touch it.
+   Examples:
+   :root { --brand: #c6f24e; --brand-2: #6d4aff; }    brand colours
+   .site-header .btn-ink { border-radius: 8px; }        a single tweak
+   ========================================================================== */
+
+/* Your own font (remove the comment marks to use it).
+   1. Copy the .woff2 files into assets/fonts/ (one file per weight).
+   2. Name them below; the paths are relative to this file.
+   3. Pick where it is used: headings (--font-display), text (--font-body) or both.
+
+@font-face { font-family: "Brand Sans"; src: url("../fonts/BrandSans-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Brand Sans"; src: url("../fonts/BrandSans-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  --font-display: "Brand Sans", "Inter Display Fallback", system-ui, sans-serif;
+  --font-body: "Brand Sans", "Inter Fallback", system-ui, sans-serif;
+}
+*/

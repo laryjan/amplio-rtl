@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/report.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Campaign Report | Amplio</title>
+  <meta name="description" content="Monthly campaign report with traffic, conversions, channel results and next steps.">
+  <meta name="theme-color" content="#f5f2eb">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://amplio.example/report.html">
+  <!-- Social sharing cards (replace og-image.jpg with your own 1200x630 image) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Amplio">
+  <meta property="og:title" content="Campaign Report | Amplio">
+  <meta property="og:description" content="Monthly campaign report with traffic, conversions, channel results and next steps.">
+  <meta property="og:url" content="https://amplio.example/report.html">
+  <meta property="og:image" content="../../../amplio.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/amplio-wm/site.webmanifest">
+  <!-- Structured data for search engines (schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://amplio.example/#org",
+          "name": "Amplio",
+          "url": "https://amplio.example/",
+          "logo": "https://amplio.example/assets/img/apple-touch-icon.png",
+          "image": "https://amplio.example/assets/img/og-image.jpg",
+          "email": "hello@amplio.example",
+          "telephone": "+1-415-000-0000",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "548 Market Street, Suite 300",
+            "addressLocality": "San Francisco",
+            "addressRegion": "CA",
+            "postalCode": "94104",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.instagram.com/",
+            "https://www.linkedin.com/",
+            "https://www.tiktok.com/",
+            "https://www.youtube.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://amplio.example/#site",
+          "url": "https://amplio.example/",
+          "name": "Amplio",
+          "publisher": {
+            "@id": "https://amplio.example/#org"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://amplio.example/search.html?q={q}",
+            "query-input": "required name=q"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://amplio.example/report.html",
+          "name": "Campaign Report | Amplio",
+          "description": "Monthly campaign report with traffic, conversions, channel results and next steps.",
+          "isPartOf": {
+            "@id": "https://amplio.example/#site"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved light/dark mode and colour skin before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var r = document.documentElement, t = null, k = null;
+      r.classList.remove("no-js");
+      try {
+        t = localStorage.getItem("amplio-theme");
+        k = localStorage.getItem("amplio-skin");
+      } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      r.setAttribute("data-bs-theme", t);
+      if (k) r.setAttribute("data-skin", k);
+      /* hide any demo photo that fails to load, the gradient placeholder behind it stays */
+      document.addEventListener("error", function (e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken");
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+    (function () {
+      var c = "";
+      try { c = localStorage.getItem("amplio-cookies") || ""; } catch (e) {}
+      var g = function (x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied";
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.2 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels) and it runs only after the visitor allows that category in the cookie bar
+       (main.js section 12). Google tags also get the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-mark"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+
+<!-- ============ MINIMAL HEADER ============ -->
+<header class="site-header bare-header" id="top">
+  <div class="container-fluid px-lg-4 d-flex align-items-center justify-content-between gap-3">
+    <a class="brand" href="index.html" aria-label="Amplio home"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</a>
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-icon theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i><i class="bi bi-sun" aria-hidden="true"></i>
+      </button>
+      <a class="btn btn-line btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to website</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="bare-main">
+<!-- ============ CAMPAIGN REPORT (client portal) ============
+     Numbers live in the JSON block #rpData at the end of this section: edit them there.
+     s4-ai.js reads it to fill the KPI tiles, both charts and the channel table for the chosen month. -->
+<section class="acc-dash rp-report rp-print" data-rp-report>
+  <div class="container-fluid px-lg-4">
+    <div class="acc-dash-grid">
+
+      <!-- sidebar (offcanvas below lg) -->
+      <aside class="acc-sidebar offcanvas-lg offcanvas-start rp-noprint" tabindex="-1" id="rpNav" aria-labelledby="rpNavLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5 mb-0" id="rpNavLabel">Portal menu</h2>
+          <button class="btn-close" type="button" data-bs-dismiss="offcanvas" data-bs-target="#rpNav" aria-label="Close menu"></button>
+        </div>
+        <div class="offcanvas-body d-block">
+          <nav class="acc-nav" aria-label="Client portal">
+            <a href="client-dashboard.html"><i class="bi bi-grid-1x2" aria-hidden="true"></i> Overview</a>
+            <a href="client-dashboard.html#campaigns"><i class="bi bi-bullseye" aria-hidden="true"></i> Campaigns <span class="acc-n">6</span></a>
+            <a class="active" href="report.html" aria-current="page"><i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i> Reports</a>
+            <a href="client-dashboard.html#creatives"><i class="bi bi-images" aria-hidden="true"></i> Creatives <span class="acc-n">4</span></a>
+            <a href="proposal.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> Proposals</a>
+            <a href="invoice.html"><i class="bi bi-receipt" aria-hidden="true"></i> Invoices</a>
+          </nav>
+          <p class="acc-side-head">Past reports</p>
+          <nav class="acc-nav" aria-label="Past reports">
+            <a href="#top" data-rp-jump="2026-09"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> September 2026</a>
+            <a href="#top" data-rp-jump="2026-08"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> August 2026</a>
+            <a href="#top" data-rp-jump="2026-07"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> July 2026</a>
+          </nav>
+          <div class="acc-plan">
+            <strong>Growth plan</strong>
+            <div class="acc-plan-bar" aria-hidden="true"><span style="--p:72%"></span></div>
+            <small>72% of this month's $48,000 media budget used</small>
+          </div>
+        </div>
+      </aside>
+
+      <!-- report -->
+      <div class="rp-main">
+
+        <!-- shown on paper only -->
+        <div class="rp-print-head" aria-hidden="true">
+          <span class="rp-logo"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true"><rect class="bm-bg" width="34" height="34" rx="11"/><path class="bm-wave" d="M7 20c3 0 3-7 6-7s3 9 6 9 3-12 6-12 2 5 2 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>amplio</span>
+          <span>Campaign report prepared for Bloomly · amplio.example</span>
+        </div>
+
+        <div class="rp-top">
+          <div>
+            <div class="d-flex flex-wrap gap-2 mb-3 rp-noprint">
+              <button class="btn btn-line btn-sm d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#rpNav" aria-controls="rpNav"><i class="bi bi-list" aria-hidden="true"></i> Portal menu</button>
+              <a class="btn btn-line btn-sm" href="client-dashboard.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Dashboard</a>
+            </div>
+            <span class="eyebrow mb-2">Monthly campaign report</span>
+            <h1><span data-rp="label">September 2026</span> <em class="serif">report</em></h1>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <span class="acc-client"><span class="acc-logo" aria-hidden="true"><i class="bi bi-flower1"></i></span> Bloomly</span>
+              <span class="text-muted-2 small"><i class="bi bi-calendar3" aria-hidden="true"></i> <span data-rp="range">Sep 1 to Sep 30, 2026</span> · prepared by Marcus Reed</span>
+            </div>
+          </div>
+          <div class="rp-actions rp-noprint">
+            <div class="acc-seg" role="group" aria-label="Report month">
+              <button type="button" data-rp-period="2026-07" aria-pressed="false">Jul</button>
+              <button type="button" data-rp-period="2026-08" aria-pressed="false">Aug</button>
+              <button type="button" data-rp-period="2026-09" aria-pressed="true">Sep</button>
+            </div>
+            <button class="btn btn-brand" type="button" data-rp-print data-rp-file="Bloomly-campaign-report"><i class="bi bi-download" aria-hidden="true"></i> Download PDF</button>
+          </div>
+        </div>
+
+        <!-- summary -->
+        <div class="rp-summary mb-4">
+          <div class="rp-summary-txt">
+            <span class="rp-kicker">The short version</span>
+            <h2 data-rp="headline">Revenue up 11.2% on 1.4% more spend</h2>
+            <p data-rp="summary">Paid search and email carried the month. The autumn skincare launch beat its ROAS target in week two, and organic revenue crossed $148,000 for the first time.</p>
+            <ul class="rp-hl">
+              <li><i class="bi bi-trophy" aria-hidden="true"></i> <span data-rp="hl1">Best month of the year so far</span></li>
+              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i> <span data-rp="hl2">3 of 4 quarterly goals hit</span></li>
+            </ul>
+          </div>
+          <figure class="rp-summary-ph ph m-0">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Best performing creative this month: model in a yellow outfit against a blue sky" width="700" height="700" fetchpriority="high">
+            <figcaption><b>Creative of the month</b><span>Lunaria collab · TikTok · CTR 4.4%</span></figcaption>
+          </figure>
+        </div>
+
+        <!-- KPI tiles -->
+        <div class="row g-3 mb-4 rp-kpis">
+          <div class="col-6 col-xl-3">
+            <div class="card-soft acc-kpi rp-kpi" data-kpi="revenue">
+              <div class="acc-kpi-top"><span>Revenue</span><i class="bi bi-cash-coin" aria-hidden="true"></i></div>
+              <div class="acc-v" data-k="v">$826,400</div>
+              <div><span class="acc-delta up" data-k="d"><i class="bi bi-arrow-up-short" aria-hidden="true"></i> 11.2%</span><span class="acc-since">vs last month</span></div>
+              <div class="rp-spark-w"><svg class="rp-spark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card-soft acc-kpi rp-kpi" data-kpi="conv">
+              <div class="acc-kpi-top"><span>Orders</span><i class="bi bi-bag-check" aria-hidden="true"></i></div>
+              <div class="acc-v" data-k="v">10,549</div>
+              <div><span class="acc-delta up" data-k="d"><i class="bi bi-arrow-up-short" aria-hidden="true"></i> 10.0%</span><span class="acc-since">vs last month</span></div>
+              <div class="rp-spark-w"><svg class="rp-spark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card-soft acc-kpi rp-kpi" data-kpi="sessions">
+              <div class="acc-kpi-top"><span>Sessions</span><i class="bi bi-people" aria-hidden="true"></i></div>
+              <div class="acc-v" data-k="v">703,500</div>
+              <div><span class="acc-delta up" data-k="d"><i class="bi bi-arrow-up-short" aria-hidden="true"></i> 8.5%</span><span class="acc-since">vs last month</span></div>
+              <div class="rp-spark-w"><svg class="rp-spark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+            </div>
+          </div>
+          <div class="col-6 col-xl-3">
+            <div class="card-soft acc-kpi rp-kpi" data-kpi="roas">
+              <div class="acc-kpi-top"><span>Blended ROAS</span><i class="bi bi-graph-up-arrow" aria-hidden="true"></i></div>
+              <div class="acc-v" data-k="v">5.85x</div>
+              <div><span class="acc-delta up" data-k="d"><i class="bi bi-arrow-up-short" aria-hidden="true"></i> 0.51x</span><span class="acc-since">target 5.0x</span></div>
+              <div class="rp-spark-w"><svg class="rp-spark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- charts -->
+        <div class="row g-3 mb-4 rp-avoid rp-row-charts">
+          <div class="col-xl-8">
+            <div class="card-soft chart-card acc-panel rp-chart-card">
+              <div class="acc-card-head">
+                <div>
+                  <h2>Traffic and orders</h2>
+                  <p class="text-muted-2 small mb-0">Daily sessions and orders, <span data-rp="range">Sep 1 to Sep 30, 2026</span></p>
+                </div>
+                <div class="acc-legend">
+                  <span><i class="rp-sw-a" aria-hidden="true"></i>Sessions</span>
+                  <span><i class="rp-sw-b" aria-hidden="true"></i>Orders</span>
+                </div>
+              </div>
+              <div class="rp-line-wrap">
+                <svg id="rpLine" class="rp-svg" viewBox="0 0 720 260" role="img" aria-label="Daily sessions and orders for the selected month"></svg>
+                <div class="rp-tip" id="rpTip" hidden></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4">
+            <div class="card-soft chart-card acc-panel">
+              <div class="acc-card-head">
+                <div>
+                  <h2>Revenue by channel</h2>
+                  <p class="text-muted-2 small mb-0">This month against last month</p>
+                </div>
+              </div>
+              <div class="rp-line-wrap"><svg id="rpBars" class="rp-svg" viewBox="0 0 360 260" role="img" aria-label="Revenue by channel, this month against last month"></svg></div>
+              <div class="acc-legend mt-2">
+                <span><i class="rp-sw-prev" aria-hidden="true"></i>Last month</span>
+                <span><i class="rp-sw-a" aria-hidden="true"></i>This month</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- channel table -->
+        <div class="card-soft acc-panel mb-4 rp-avoid rp-table-card">
+          <div class="acc-card-head">
+            <h2>Channel results</h2>
+            <span class="tag">Data-driven attribution · 30-day click</span>
+          </div>
+          <div class="acc-table-wrap" tabindex="0" role="region" aria-label="Campaign results table">
+            <table class="acc-table rp-table">
+              <caption class="visually-hidden">Results by channel for the selected month</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Channel</th>
+                  <th scope="col" class="num">Sessions</th>
+                  <th scope="col" class="num">Orders</th>
+                  <th scope="col" class="num">Conv. rate</th>
+                  <th scope="col" class="num">Spend</th>
+                  <th scope="col" class="num">Revenue</th>
+                  <th scope="col" class="num">ROAS</th>
+                  <th scope="col" class="num">vs last month</th>
+                </tr>
+              </thead>
+              <tbody id="rpRows">
+                <tr>
+                  <th scope="row" class="acc-name"><i class="rp-dot" style="--c:var(--brand-2)" aria-hidden="true"></i>Paid search</th>
+                  <td class="num">182,400</td>
+                  <td class="num">3,912</td>
+                  <td class="num">2.14%</td>
+                  <td class="num">$61,800</td>
+                  <td class="num">$312,800</td>
+                  <td class="num">5.06x</td>
+                  <td class="num"><span class="acc-delta up">+11.1%</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="acc-name"><i class="rp-dot" style="--c:var(--coral)" aria-hidden="true"></i>Paid social</th>
+                  <td class="num">236,900</td>
+                  <td class="num">3,105</td>
+                  <td class="num">1.31%</td>
+                  <td class="num">$68,400</td>
+                  <td class="num">$247,900</td>
+                  <td class="num">3.62x</td>
+                  <td class="num"><span class="acc-delta up">+8.5%</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="acc-name"><i class="rp-dot" style="--c:var(--brand)" aria-hidden="true"></i>Organic &amp; SEO</th>
+                  <td class="num">204,300</td>
+                  <td class="num">1,986</td>
+                  <td class="num">0.97%</td>
+                  <td class="num">$0</td>
+                  <td class="num">$148,700</td>
+                  <td class="num">n/a</td>
+                  <td class="num"><span class="acc-delta up">+12.7%</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="acc-name"><i class="rp-dot" style="--c:var(--muted)" aria-hidden="true"></i>Email &amp; CRM</th>
+                  <td class="num">58,200</td>
+                  <td class="num">1,034</td>
+                  <td class="num">1.78%</td>
+                  <td class="num">$4,200</td>
+                  <td class="num">$74,400</td>
+                  <td class="num">17.71x</td>
+                  <td class="num"><span class="acc-delta up">+11.4%</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" class="acc-name"><i class="rp-dot" style="--c:var(--text)" aria-hidden="true"></i>Affiliates</th>
+                  <td class="num">21,700</td>
+                  <td class="num">512</td>
+                  <td class="num">2.36%</td>
+                  <td class="num">$6,900</td>
+                  <td class="num">$42,600</td>
+                  <td class="num">6.17x</td>
+                  <td class="num"><span class="acc-delta up">+22.8%</span></td>
+                </tr>
+              </tbody>
+              <tfoot id="rpFoot">
+                <tr>
+                  <th scope="row">Total</th>
+                  <td class="num">703,500</td>
+                  <td class="num">10,549</td>
+                  <td class="num">1.50%</td>
+                  <td class="num">$141,300</td>
+                  <td class="num">$826,400</td>
+                  <td class="num">5.85x</td>
+                  <td class="num"><span class="acc-delta up">+11.2%</span></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <!-- campaigns + goals -->
+        <div class="row g-3 mb-4 rp-avoid">
+          <div class="col-lg-7">
+            <div class="card-soft acc-panel">
+              <div class="acc-card-head"><h2>Top campaigns</h2><span class="tag">By revenue</span></div>
+              <ol class="rp-camps">
+                <li>
+                  <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="" width="200" height="200" loading="lazy"></figure>
+                  <div class="rp-camp-txt"><strong>Shopping: Best Sellers</strong><small>Google Shopping · always on</small></div>
+                  <div class="rp-camp-n"><b>$268,400</b><small>4.35x ROAS</small></div>
+                  <span class="rp-camp-bar" aria-hidden="true"><i style="--p:100%"></i></span>
+                </li>
+                <li>
+                  <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="" width="200" height="200" loading="lazy"></figure>
+                  <div class="rp-camp-txt"><strong>Autumn Skincare Launch</strong><small>Meta Ads · started Sep 14</small></div>
+                  <div class="rp-camp-n"><b>$241,900</b><small>5.02x ROAS</small></div>
+                  <span class="rp-camp-bar" aria-hidden="true"><i style="--p:90%"></i></span>
+                </li>
+                <li>
+                  <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="" width="200" height="200" loading="lazy"></figure>
+                  <div class="rp-camp-txt"><strong>Retargeting: Cart Abandon</strong><small>Meta Ads · always on</small></div>
+                  <div class="rp-camp-n"><b>$132,700</b><small>6.23x ROAS</small></div>
+                  <span class="rp-camp-bar" aria-hidden="true"><i style="--p:49%"></i></span>
+                </li>
+                <li>
+                  <figure class="ph m-0"><img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&amp;fit=crop&amp;w=200&amp;q=80" alt="" width="200" height="200" loading="lazy"></figure>
+                  <div class="rp-camp-txt"><strong>Brand Search Defence</strong><small>Google Ads · always on</small></div>
+                  <div class="rp-camp-n"><b>$96,300</b><small>7.77x ROAS</small></div>
+                  <span class="rp-camp-bar" aria-hidden="true"><i style="--p:36%"></i></span>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card-soft acc-panel">
+              <div class="acc-card-head"><h2>Q3 goals</h2><span class="tag">Jul to Sep</span></div>
+              <ul class="rp-goals">
+                <li class="is-done">
+                  <div class="rp-goal-head"><span>Revenue of $2.2M</span><b>$2.25M</b></div>
+                  <div class="rp-goal-track"><i style="--p:100%"></i></div>
+                  <small><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Hit, 102% of goal</small>
+                </li>
+                <li class="is-done">
+                  <div class="rp-goal-head"><span>Blended ROAS of 5.0x</span><b>5.42x</b></div>
+                  <div class="rp-goal-track"><i style="--p:100%"></i></div>
+                  <small><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Hit in August and September</small>
+                </li>
+                <li class="is-done">
+                  <div class="rp-goal-head"><span>Organic sessions +20% vs Q2</span><b>+24%</b></div>
+                  <div class="rp-goal-track"><i style="--p:100%"></i></div>
+                  <small><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Hit, 6 new guides ranking top 3</small>
+                </li>
+                <li>
+                  <div class="rp-goal-head"><span>25,000 new email subscribers</span><b>18,040</b></div>
+                  <div class="rp-goal-track"><i style="--p:72%"></i></div>
+                  <small><i class="bi bi-hourglass-split" aria-hidden="true"></i> 72%, carried into Q4 with the gift guide</small>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- next steps + note -->
+        <div class="row g-3 rp-avoid">
+          <div class="col-lg-7">
+            <div class="card-soft acc-panel">
+              <div class="acc-card-head"><h2>Next steps for October</h2><span class="tag">4 actions</span></div>
+              <ol class="rp-next">
+                <li>
+                  <span class="rp-next-no">1</span>
+                  <div><strong>Move $6,000 from Pinterest into the Lunaria TikTok collab</strong><small>Owner: Marcus · by Oct 9 · expected +$18k revenue</small></div>
+                </li>
+                <li>
+                  <span class="rp-next-no">2</span>
+                  <div><strong>Launch the gift guide on Meta and Pinterest with 12 new creatives</strong><small>Owner: Elena · by Oct 20 · needs your approval of the script</small></div>
+                </li>
+                <li>
+                  <span class="rp-next-no">3</span>
+                  <div><strong>Publish 6 comparison pages for night serum questions</strong><small>Owner: Priya · by Oct 31 · aims at AI assistant answers and search</small></div>
+                </li>
+                <li>
+                  <span class="rp-next-no">4</span>
+                  <div><strong>Build the Black Friday email sequence: 5 emails for 3 segments</strong><small>Owner: Priya · by Nov 6 · draft to you on Oct 28</small></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <figure class="rp-note m-0">
+              <span class="rp-note-ph"><img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&amp;fit=crop&amp;w=160&amp;q=80" alt="" width="64" height="64" loading="lazy"></span>
+              <blockquote>"September proved the new search structure works. October is about getting the gift guide out early, before CPMs climb in November. I would rather we are ready two weeks too soon than one day late."</blockquote>
+              <figcaption><b>Marcus Reed</b><span>Account manager, Amplio</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <p class="rp-sources text-muted-2 small mt-4 mb-0"><i class="bi bi-database" aria-hidden="true"></i> Sources: GA4, Google Ads, Meta Ads, TikTok Ads, Pinterest Ads, Klaviyo and Shopify. Revenue is net of refunds. Report generated <span data-rp="generated">October 2, 2026</span>.</p>
+
+        <script type="application/json" id="rpData">
+{
+  "start": "2026-09",
+  "prev": { "sessions": 581000, "conv": 8410, "spend": 121400, "revenue": 664000, "roas": 5.47 },
+  "channels": ["Paid search", "Paid social", "Organic & SEO", "Email & CRM", "Affiliates"],
+  "short": ["Search", "Social", "Organic", "Email", "Affil."],
+  "periods": {
+    "2026-07": {
+      "label": "July 2026", "range": "Jul 1 to Jul 31, 2026", "first": "2026-07-01", "days": 31, "trend": 0.08, "generated": "August 3, 2026", "hl1": "Product feed rebuilt for Q4", "hl2": "Loyalty emails added $8,000",
+      "headline": "A steady July: revenue up 1.9%",
+      "summary": "Summer slowed paid social, but search held its cost per order and the new loyalty emails added $8,000. We used the quieter month to rebuild the product feed.",
+      "sessions": [158100, 207300, 176900, 51700, 16900],
+      "conv": [3310, 2640, 1660, 880, 395],
+      "spend": [57200, 66800, 0, 3900, 5800],
+      "revenue": [262300, 204900, 118400, 61200, 30100]
+    },
+    "2026-08": {
+      "label": "August 2026", "range": "Aug 1 to Aug 31, 2026", "first": "2026-08-01", "days": 31, "trend": 0.12, "generated": "September 2, 2026", "hl1": "Best affiliate month since spring", "hl2": "Shopping revenue up $19,000",
+      "headline": "Revenue up 9.8% as back-to-school landed",
+      "summary": "The rebuilt Shopping feed lifted search revenue by $19,000 and affiliates had their best month since spring. Paid social ROAS dipped while we tested new hooks.",
+      "sessions": [165200, 221000, 188600, 54900, 18400],
+      "conv": [3540, 2880, 1790, 950, 431],
+      "spend": [58900, 70100, 0, 4100, 6200],
+      "revenue": [281500, 228400, 131900, 66800, 34700]
+    },
+    "2026-09": {
+      "label": "September 2026", "range": "Sep 1 to Sep 30, 2026", "first": "2026-09-01", "days": 30, "trend": 0.18, "generated": "October 2, 2026", "hl1": "Best month of the year so far", "hl2": "3 of 4 quarterly goals hit",
+      "headline": "Revenue up 11.2% on 1.4% more spend",
+      "summary": "Paid search and email carried the month. The autumn skincare launch beat its ROAS target in week two, and organic revenue crossed $148,000 for the first time.",
+      "sessions": [182400, 236900, 204300, 58200, 21700],
+      "conv": [3912, 3105, 1986, 1034, 512],
+      "spend": [61800, 68400, 0, 4200, 6900],
+      "revenue": [312800, 247900, 148700, 74400, 42600]
+    }
+  }
+}
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bare-footer">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>© <span id="year">2026</span> Amplio. All rights reserved.</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></span>
+  </div>
+</footer>
+
+<!-- ============ SHARED OVERLAYS ============ -->
+<!-- Search -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" role="dialog" aria-label="Search" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <form class="search-form" action="https://netmakers.pl/amplio-wm/rtl/search.html" method="get" role="search" data-live-search="index">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="searchInput">Search the site</label>
+        <input type="search" id="searchInput" name="q" placeholder="Search services, case studies, articles…" autocomplete="off">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </form>
+      <!-- Live suggestions while typing (main.js section 13, index: assets/js/search-index.js) -->
+      <div class="search-live" id="searchLive" role="listbox" aria-label="Suggestions" hidden></div>
+      <div class="search-hints"><span class="text-muted-2 small">Popular:</span> <a class="tag" href="search18ff.html?q=SEO+audit">SEO audit</a> <a class="tag" href="search48cd.html?q=TikTok+ads">TikTok ads</a> <a class="tag" href="searchbc3a.html?q=Email+flows">Email flows</a> <a class="tag" href="pricing.html">Pricing</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- Video lightbox: any element with data-video="../file.mp4" opens it -->
+<div class="modal fade video-modal" id="videoModal" tabindex="-1" role="dialog" aria-label="Showreel video" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="ratio ratio-16x9"><video controls playsinline preload="none"></video></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie consent with categories (remembers the choice in localStorage, sends Google Consent Mode v2 updates; main.js section 12) -->
+<div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+  <p class="mb-0"><i class="bi bi-cookie" aria-hidden="true"></i> We use cookies to measure campaigns and improve this site. <a href="privacy.html">Learn more</a></p>
+  <div class="cookie-prefs" hidden>
+    <label class="cookie-cat"><span><strong>Necessary</strong><small>Keep the site working and remember your choices. Always on.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" checked disabled></span></label>
+    <label class="cookie-cat"><span><strong>Analytics</strong><small>Visit statistics that show us what to improve.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="analytics"></span></label>
+    <label class="cookie-cat"><span><strong>Marketing</strong><small>Ad measurement and embedded services such as the booking calendar.</small></span><span class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" name="marketing"></span></label>
+  </div>
+  <div class="cookie-actions">
+    <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="necessary">Only necessary</button>
+    <button class="btn btn-line btn-sm" type="button" data-cookie="save" hidden>Save choices</button>
+    <button class="btn btn-brand btn-sm" type="button" data-cookie="all">Accept all</button>
+  </div>
+</div>
+
+<!-- Colour skin panel (demo feature: delete this block to remove it) -->
+<div class="skin-panel" id="skinPanel">
+  <button class="skin-toggle" type="button" aria-expanded="false" aria-controls="skinBody" aria-label="Colour skins"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <div class="skin-body" id="skinBody" hidden>
+    <strong class="d-block mb-1">Colour skins</strong>
+    <p class="small text-muted-2 mb-2">Every colour on the page follows two CSS variables.</p>
+    <div class="skins">
+      <button type="button" class="skin" data-skin-set="lime" style="--a:#c6f24e;--b:#6d4aff" aria-label="Lime colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sunset" style="--a:#ffc26b;--b:#e2483d" aria-label="Sunset colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="mint" style="--a:#7ef0c4;--b:#1f5eff" aria-label="Mint colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="sky" style="--a:#9fd8ff;--b:#e8366d" aria-label="Sky colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="lemon" style="--a:#f5e35a;--b:#2c3e9f" aria-label="Lemon colour skin" aria-pressed="false"></button>
+      <button type="button" class="skin" data-skin-set="blossom" style="--a:#ffb3d9;--b:#0d7a5f" aria-label="Blossom colour skin" aria-pressed="false"></button>
+    </div>
+    <hr>
+    <div class="d-flex justify-content-between align-items-center small"><span>Dark mode</span><button class="btn btn-line btn-sm" type="button" data-theme-toggle>Switch</button></div>
+    <a class="btn btn-brand btn-sm w-100 mt-3" href="https://wrapmarket.com/item/amplio-digital-marketing-agency-html-template-WF51THLN8" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i> Buy on Wrapmarket</a>
+  </div>
+</div>
+
+
+
+
+<button class="to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.min.js"></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/amplio-wm/rtl/report.html by HTTrack Website Copier/3.x [XR&CO], Mon, 21 Dec 2026 08:50:15 GMT -->
+</html>
